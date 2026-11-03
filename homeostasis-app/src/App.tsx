@@ -41,9 +41,11 @@ export function App() {
 
   return (
     <>
-      <a className="sr-only" href="#main">Skip to content</a>
+      <button type="button" className="sr-only" onClick={() => document.getElementById('main')?.focus()}>
+        Skip to content
+      </button>
       <header className="app-header">
-        <a className="brand" href="#/">
+        <a className="brand" href="#home">
           <b>Homeostasis</b>
           <span>MCAT Gen Bio · Ch. 10 · Yusuf A. Hasan</span>
         </a>
@@ -67,7 +69,7 @@ export function App() {
           ))}
         </nav>
       ) : null}
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <ErrorBoundary label="This view" key={route.view}>
           {route.view === 'home' ? <HomeView /> : null}
           {route.view === 'learn' ? <LearnView id={route.id} /> : null}

@@ -10,9 +10,13 @@ export type Route =
   | { view: 'glossary' }
   | { view: 'coverage' };
 
+/**
+ * Accepts both "#/learn/p1s06" and the share-safe plain form "#learn-p1s06" (letters, digits, hyphens),
+ * which is what the app generates so links survive hosts that only pass simple fragments.
+ */
 export function parseHash(hash: string): Route {
   const h = hash.replace(/^#\/?/, '');
-  const [view, a, b] = h.split('/');
+  const [view, a, b] = h.includes('/') ? h.split('/') : h.split('-');
   switch (view) {
     case 'learn':
       return a ? { view: 'learn', id: a } : { view: 'learn', id: '' };
@@ -32,13 +36,13 @@ export function parseHash(hash: string): Route {
 export function href(r: Route): string {
   switch (r.view) {
     case 'home':
-      return '#/';
+      return '#home';
     case 'learn':
-      return `#/learn/${r.id}`;
+      return r.id ? `#learn-${r.id}` : '#learn';
     case 'story':
-      return `#/story/${r.id ?? ''}${r.id ? `/${r.step}` : ''}`;
+      return r.id ? `#story-${r.id}-${r.step}` : '#story';
     default:
-      return `#/${r.view}`;
+      return `#${r.view}`;
   }
 }
 
