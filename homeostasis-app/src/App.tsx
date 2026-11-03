@@ -10,6 +10,7 @@ import { QuizView } from './views/QuizView';
 import { StoryView } from './views/StoryView';
 import { CoverageView } from './views/CoverageView';
 import { GlossaryView } from './views/GlossaryView';
+import { AtlasView } from './views/AtlasView';
 import { load } from './lib/storage';
 
 const MODES: { view: Route['view']; label: string; to: Route }[] = [
@@ -19,6 +20,7 @@ const MODES: { view: Route['view']; label: string; to: Route }[] = [
   { view: 'review', label: 'Quick Review', to: { view: 'review' } },
   { view: 'recall', label: 'Active Recall', to: { view: 'recall' } },
   { view: 'quiz', label: 'Quiz', to: { view: 'quiz' } },
+  { view: 'atlas', label: '3D Atlas', to: { view: 'atlas' } },
   { view: 'glossary', label: 'Glossary', to: { view: 'glossary' } },
   { view: 'coverage', label: 'Sources & Coverage', to: { view: 'coverage' } },
 ];
@@ -79,6 +81,7 @@ export function App() {
           {route.view === 'quiz' ? <QuizView /> : null}
           {route.view === 'glossary' ? <GlossaryView /> : null}
           {route.view === 'coverage' ? <CoverageView /> : null}
+          {route.view === 'atlas' ? <AtlasView /> : null}
         </ErrorBoundary>
       </main>
     </>

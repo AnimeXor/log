@@ -47,6 +47,10 @@ export function HomeView() {
           <b>Quiz</b>
           <span>56 original questions: multiple choice, ordering, and calculations, each explained and linked back to the lecture.</span>
         </a>
+        <a className="mode-card" href={href({ view: 'atlas' })}>
+          <b>3D Atlas</b>
+          <span>Real 3-D anatomy (BodyParts3D): kidneys, vessels, adrenals, liver, heart, airways, brain, hypothalamus & pituitary. Orbit, zoom, tap to identify.</span>
+        </a>
         <a className="mode-card" href={href({ view: 'coverage' })}>
           <b>Sources & Coverage</b>
           <span>The 29 accuracy notes, concept inventory, coverage audit, references, and the app’s limitations.</span>

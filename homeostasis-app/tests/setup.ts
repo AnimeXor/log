@@ -7,3 +7,4 @@ if (!window.requestAnimationFrame) {
   window.cancelAnimationFrame = (id: number) => window.clearTimeout(id);
 }
 window.scrollTo = () => {};
+HTMLCanvasElement.prototype.getContext = (() => null) as unknown as typeof HTMLCanvasElement.prototype.getContext;

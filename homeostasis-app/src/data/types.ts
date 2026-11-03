@@ -98,7 +98,13 @@ export type VisualId =
   | 'epidermalCells'
   | 'dermis'
   | 'receptors'
-  | 'thermo';
+  | 'thermo'
+  | 'urinary3d'
+  | 'kidneyCut3d'
+  | 'raas3d'
+  | 'adh3d'
+  | 'skin3d'
+  | 'dermis3d';
 
 export interface TeachingUnit {
   /** Matches LectureSection.id — lecture order comes from the generated record, never from this list. */

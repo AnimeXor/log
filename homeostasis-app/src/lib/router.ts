@@ -8,7 +8,8 @@ export type Route =
   | { view: 'recall' }
   | { view: 'quiz' }
   | { view: 'glossary' }
-  | { view: 'coverage' };
+  | { view: 'coverage' }
+  | { view: 'atlas' };
 
 /**
  * Accepts both "#/learn/p1s06" and the share-safe plain form "#learn-p1s06" (letters, digits, hyphens),
@@ -27,6 +28,7 @@ export function parseHash(hash: string): Route {
     case 'quiz':
     case 'glossary':
     case 'coverage':
+    case 'atlas':
       return { view } as Route;
     default:
       return { view: 'home' };

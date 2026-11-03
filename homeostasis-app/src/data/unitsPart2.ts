@@ -27,7 +27,7 @@ export const UNITS_PART2: TeachingUnit[] = [
     sectionId: 'p2s02',
     shortTitle: 'RAAS step by step',
     yield: 'core',
-    visuals: ['raas'],
+    visuals: ['raas', 'raas3d'],
     prerequisites: ['p2s01'],
     lookingAt: 'The renin–angiotensin–aldosterone system as a relay across organs: kidney → blood (from liver) → lungs → vessels and adrenal cortex.',
     card: {
@@ -222,7 +222,7 @@ export const UNITS_PART2: TeachingUnit[] = [
     sectionId: 'p2s09',
     shortTitle: 'ADH controls water',
     yield: 'core',
-    visuals: ['adh'],
+    visuals: ['adh', 'adh3d'],
     prerequisites: ['p1s05', 'p1s13'],
     lookingAt: 'The ADH pathway from brain to kidney, and why recovering water lowers blood osmolarity.',
     card: {
@@ -299,7 +299,7 @@ export const UNITS_PART2: TeachingUnit[] = [
     sectionId: 'p2s12',
     shortTitle: 'Skin: outer epidermis',
     yield: 'core',
-    visuals: ['skin'],
+    visuals: ['skin', 'skin3d'],
     lookingAt: 'A cross-section of skin, starting from the surface: stratum corneum and (in thick skin) stratum lucidum.',
     card: {
       plain:
@@ -386,7 +386,7 @@ export const UNITS_PART2: TeachingUnit[] = [
     sectionId: 'p2s16',
     shortTitle: 'Dermis & receptor list',
     yield: 'high',
-    visuals: ['dermis'],
+    visuals: ['dermis', 'dermis3d'],
     prerequisites: ['p2s12'],
     lookingAt: 'The dermis beneath the epidermis, its contents, and where the four touch receptors sit.',
     card: {

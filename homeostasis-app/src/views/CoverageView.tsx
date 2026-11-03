@@ -25,6 +25,7 @@ const SIMPLIFICATIONS = [
   'Vasopressin V1/V2 curves: illustrative dose–response showing V2 effects at lower concentrations than V1 vasoconstriction.',
   'Skin: epidermis drawn far thicker than real; cells and receptors enlarged; keratinocyte transit “about a month” is approximate.',
   'Receptor spike trains: schematic slowly- vs rapidly-adapting patterns, not recordings.',
+  '3-D scenes: flow and hormone particles are greatly enlarged and slowed; hormone routes through the heart and lungs are shortened; bladder filling shown by scaling the real bladder mesh; kidney cut faces use the exact mesh outline with a fitted schematic interior.',
   'Thermoregulation: sweat rate and humidity–evaporation relation (≈ 1 − 0.95·RH) are illustrative; L_v ≈ 2.4 kJ/g.',
 ];
 
@@ -62,7 +63,7 @@ export function CoverageView() {
         <h2>Honest limitations</h2>
         <ul>
           <li>
-            <b>No 3D models.</b> No Atlas files were attached, and I did not find licence-clear, verifiably accurate 3D assets for the microscopic structures this chapter is about (nephron segments, filtration barrier, skin strata, receptors). Every visual is a custom 2-D SVG built to preserve the relationships that matter, with scrubbable, frame-by-frame animation. The kidney is shown both intact and as an animated coronal cross-section.
+            <b>3-D anatomy.</b> The real 3-D meshes come from your Human Atlas archive (BodyParts3D 4.0, adult male, CC BY 4.0): 195 chapter-relevant meshes are embedded (positions quantized to &lt;0.03 mm). Animations (blood, urine, hormone particles; camera paths) are drawn along centrelines computed from the real vessel meshes. What the source does NOT contain is shown schematically and labelled: kidney internal anatomy on the cut face (outline exact), urethral sphincters (rings), lung surfaces (bronchial tree shown instead), the posterior/anterior pituitary boundary (approximate colouring), and all microscopic structures (nephron, cells, skin layers — the 3-D skin block is a procedural model).
           </li>
           <li>
             <b>Verification.</b> Corrections use the sources already cited in your notes (A1–A29 links below). Added facts (e.g., GFR ≈ 180 L/day, ~65% PCT reabsorption, V1/V2 receptors, receptor adaptation types) come from standard references (OpenStax Anatomy & Physiology 2e ch. 5 & 25; standard physiology texts). I did <b>not</b> re-fetch those pages live while building this, so treat added values as standard textbook approximations.
@@ -227,6 +228,7 @@ export function CoverageView() {
         <ul>
           <li>Lecture: Yusuf A. Hasan, “2025-2026 MCAT General Biology, Chapter 10 — Homeostasis,” Parts 1 & 2 (YouTube), via your supplied caption-based notes.</li>
           <li>All sources linked in accuracy notes A1–A29 above (NIDDK, OpenStax, Oregon State Open Text, DailyMed, NCI, WHO/FIGO, PubMed/PMC primary studies).</li>
+          <li>BodyParts3D 4.0, © The Database Center for Life Science (DBCLS), CC BY 4.0 — https://dbarchive.biosciencedbc.jp/en/bodyparts3d/ ; Mitsuhashi et al., Nucleic Acids Res. 2009, doi:10.1093/nar/gkn613. Packaged by the Human Atlas app (MIT License, © 2026 ashemag), simplified ≤0.2% relative error.</li>
           <li>OpenStax, Anatomy & Physiology 2e — ch. 25 (urinary system: 25.4–25.8) and ch. 5 (integumentary system).</li>
           <li>OpenStax, Biology 2e — 2.2 (water), 6.4 (ATP), 41.4 (nitrogenous wastes). OpenStax, Chemistry 2e — 14.3 (acid–base strength).</li>
           <li>AAMC, “What’s on the MCAT Exam?” content outline (Biological and Biochemical Foundations: excretory and integumentary systems) — basis for “MCAT relevance” labels, which are inferred, not guaranteed.</li>

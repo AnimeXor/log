@@ -7,7 +7,7 @@ export const UNITS_PART1: TeachingUnit[] = [
     sectionId: 'p1s01',
     shortTitle: 'Kidney blood supply',
     yield: 'core',
-    visuals: ['kidneyOverview'],
+    visuals: ['kidneyOverview', 'urinary3d'],
     lookingAt: 'The two kidneys on the back wall of the abdomen, the big artery that feeds them (aorta), and the big vein that drains them (inferior vena cava).',
     card: {
       plain:
@@ -98,7 +98,7 @@ export const UNITS_PART1: TeachingUnit[] = [
     sectionId: 'p1s04',
     shortTitle: 'Cortex, medulla & drainage',
     yield: 'core',
-    visuals: ['kidneySection', 'sphincters'],
+    visuals: ['kidneySection', 'sphincters', 'kidneyCut3d'],
     prerequisites: ['p1s02'],
     lookingAt: 'A kidney cut in half (coronal section) showing the outer cortex, inner medulla, and the central collecting system — plus the two urethral sphincters.',
     card: {

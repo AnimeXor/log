@@ -53,11 +53,15 @@ describe('every lecture section renders without crashing, with its diagrams', ()
 
 describe('every registered visual renders in isolation', () => {
   for (const id of Object.keys(VISUALS) as VisualId[]) {
-    it(id, () => {
+    it(id, async () => {
       const C = VISUALS[id];
-      const { container } = render(<C />);
-      expect(container.querySelector('svg')).not.toBeNull();
-    });
+      const { container, findByText } = render(<C />);
+      if (/3d$/.test(id)) {
+        // jsdom has no WebGL: the 3-D view must load and fall back gracefully with an explanation
+        expect(await findByText(/WebGL/, {}, { timeout: 15000 })).toBeTruthy();
+        expect(container.querySelector('figure.diagram')).not.toBeNull();
+      } else expect(container.querySelector('svg')).not.toBeNull();
+    }, 20000);
   }
 });
 

@@ -186,6 +186,8 @@ export function DiagramShell(props: {
   arrowsToggle?: boolean;
   caption?: ReactNode;
   footer?: ReactNode;
+  /** WebGL stage: no CSS zoom wrapper (the 3-D camera handles zoom). */
+  stage3d?: boolean;
 }) {
   const [labelMode, setLabelMode] = useState<LabelMode>(props.defaultLabels ?? 'essentials');
   const [selected, setSelected] = useState<string | null>(null);
@@ -276,7 +278,7 @@ export function DiagramShell(props: {
 
   return (
     <DiagramCtx.Provider value={ctx}>
-      <figure className={`diagram${expanded ? ' diagram--expanded' : ''}${focus ? ' diagram--focus' : ''}`}>
+      <figure className={`diagram${expanded ? ' diagram--expanded' : ''}${focus ? ' diagram--focus' : ''}${props.stage3d ? ' diagram--3d' : ''}`}>
         <figcaption className="diagram__head">
           <div className="diagram__title">{props.title}</div>
           <div className="diagram__tools">
@@ -302,8 +304,8 @@ export function DiagramShell(props: {
           </div>
         ) : null}
 
-        <div className="diagram__stage" ref={stageRef} onClick={() => labelMode !== 'quiz' && setSelected(null)}>
-          {expanded ? <ZoomPan>{props.children}</ZoomPan> : props.children}
+        <div className="diagram__stage" ref={stageRef} onClick={() => !props.stage3d && labelMode !== 'quiz' && setSelected(null)}>
+          {expanded && !props.stage3d ? <ZoomPan>{props.children}</ZoomPan> : props.children}
         </div>
 
         {caption ? (
