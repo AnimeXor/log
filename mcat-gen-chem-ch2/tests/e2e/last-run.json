@@ -1,0 +1,563 @@
+{
+  "started": "2026-12-08T08:29:49.479Z",
+  "units": 27,
+  "checks": [
+    {
+      "name": "phone-320 home renders a heading",
+      "ok": true,
+      "detail": "The periodic table, one lecture stop at a time"
+    },
+    {
+      "name": "phone-320 review renders a heading",
+      "ok": true,
+      "detail": "Quick review"
+    },
+    {
+      "name": "phone-320 recall renders a heading",
+      "ok": true,
+      "detail": "Active recall"
+    },
+    {
+      "name": "phone-320 quiz renders a heading",
+      "ok": true,
+      "detail": "Practice quiz"
+    },
+    {
+      "name": "phone-320 lab renders a heading",
+      "ok": true,
+      "detail": "Trend lab"
+    },
+    {
+      "name": "phone-320 reference renders a heading",
+      "ok": true,
+      "detail": "Sources & audit"
+    },
+    {
+      "name": "phone-320: no horizontal overflow on any view, unit or scene",
+      "ok": true,
+      "detail": "27 units + 6 views"
+    },
+    {
+      "name": "phone-320: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phone-375 home renders a heading",
+      "ok": true,
+      "detail": "The periodic table, one lecture stop at a time"
+    },
+    {
+      "name": "phone-375 review renders a heading",
+      "ok": true,
+      "detail": "Quick review"
+    },
+    {
+      "name": "phone-375 recall renders a heading",
+      "ok": true,
+      "detail": "Active recall"
+    },
+    {
+      "name": "phone-375 quiz renders a heading",
+      "ok": true,
+      "detail": "Practice quiz"
+    },
+    {
+      "name": "phone-375 lab renders a heading",
+      "ok": true,
+      "detail": "Trend lab"
+    },
+    {
+      "name": "phone-375 reference renders a heading",
+      "ok": true,
+      "detail": "Sources & audit"
+    },
+    {
+      "name": "phone-375: no horizontal overflow on any view, unit or scene",
+      "ok": true,
+      "detail": "27 units + 6 views"
+    },
+    {
+      "name": "phone-375: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "iphone-393x852 home renders a heading",
+      "ok": true,
+      "detail": "The periodic table, one lecture stop at a time"
+    },
+    {
+      "name": "iphone-393x852 review renders a heading",
+      "ok": true,
+      "detail": "Quick review"
+    },
+    {
+      "name": "iphone-393x852 recall renders a heading",
+      "ok": true,
+      "detail": "Active recall"
+    },
+    {
+      "name": "iphone-393x852 quiz renders a heading",
+      "ok": true,
+      "detail": "Practice quiz"
+    },
+    {
+      "name": "iphone-393x852 lab renders a heading",
+      "ok": true,
+      "detail": "Trend lab"
+    },
+    {
+      "name": "iphone-393x852 reference renders a heading",
+      "ok": true,
+      "detail": "Sources & audit"
+    },
+    {
+      "name": "iphone-393x852: no horizontal overflow on any view, unit or scene",
+      "ok": true,
+      "detail": "27 units + 6 views"
+    },
+    {
+      "name": "iphone-393x852: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phone-430 home renders a heading",
+      "ok": true,
+      "detail": "The periodic table, one lecture stop at a time"
+    },
+    {
+      "name": "phone-430 review renders a heading",
+      "ok": true,
+      "detail": "Quick review"
+    },
+    {
+      "name": "phone-430 recall renders a heading",
+      "ok": true,
+      "detail": "Active recall"
+    },
+    {
+      "name": "phone-430 quiz renders a heading",
+      "ok": true,
+      "detail": "Practice quiz"
+    },
+    {
+      "name": "phone-430 lab renders a heading",
+      "ok": true,
+      "detail": "Trend lab"
+    },
+    {
+      "name": "phone-430 reference renders a heading",
+      "ok": true,
+      "detail": "Sources & audit"
+    },
+    {
+      "name": "phone-430: no horizontal overflow on any view, unit or scene",
+      "ok": true,
+      "detail": "27 units + 6 views"
+    },
+    {
+      "name": "phone-430: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ipad-768 home renders a heading",
+      "ok": true,
+      "detail": "The periodic table, one lecture stop at a time"
+    },
+    {
+      "name": "ipad-768 review renders a heading",
+      "ok": true,
+      "detail": "Quick review"
+    },
+    {
+      "name": "ipad-768 recall renders a heading",
+      "ok": true,
+      "detail": "Active recall"
+    },
+    {
+      "name": "ipad-768 quiz renders a heading",
+      "ok": true,
+      "detail": "Practice quiz"
+    },
+    {
+      "name": "ipad-768 lab renders a heading",
+      "ok": true,
+      "detail": "Trend lab"
+    },
+    {
+      "name": "ipad-768 reference renders a heading",
+      "ok": true,
+      "detail": "Sources & audit"
+    },
+    {
+      "name": "ipad-768: no horizontal overflow on any view, unit or scene",
+      "ok": true,
+      "detail": "27 units + 6 views"
+    },
+    {
+      "name": "ipad-768: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ipad-820x1180 home renders a heading",
+      "ok": true,
+      "detail": "The periodic table, one lecture stop at a time"
+    },
+    {
+      "name": "ipad-820x1180 review renders a heading",
+      "ok": true,
+      "detail": "Quick review"
+    },
+    {
+      "name": "ipad-820x1180 recall renders a heading",
+      "ok": true,
+      "detail": "Active recall"
+    },
+    {
+      "name": "ipad-820x1180 quiz renders a heading",
+      "ok": true,
+      "detail": "Practice quiz"
+    },
+    {
+      "name": "ipad-820x1180 lab renders a heading",
+      "ok": true,
+      "detail": "Trend lab"
+    },
+    {
+      "name": "ipad-820x1180 reference renders a heading",
+      "ok": true,
+      "detail": "Sources & audit"
+    },
+    {
+      "name": "ipad-820x1180: no horizontal overflow on any view, unit or scene",
+      "ok": true,
+      "detail": "27 units + 6 views"
+    },
+    {
+      "name": "ipad-820x1180: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ipad-1024x1366 home renders a heading",
+      "ok": true,
+      "detail": "The periodic table, one lecture stop at a time"
+    },
+    {
+      "name": "ipad-1024x1366 review renders a heading",
+      "ok": true,
+      "detail": "Quick review"
+    },
+    {
+      "name": "ipad-1024x1366 recall renders a heading",
+      "ok": true,
+      "detail": "Active recall"
+    },
+    {
+      "name": "ipad-1024x1366 quiz renders a heading",
+      "ok": true,
+      "detail": "Practice quiz"
+    },
+    {
+      "name": "ipad-1024x1366 lab renders a heading",
+      "ok": true,
+      "detail": "Trend lab"
+    },
+    {
+      "name": "ipad-1024x1366 reference renders a heading",
+      "ok": true,
+      "detail": "Sources & audit"
+    },
+    {
+      "name": "ipad-1024x1366: no horizontal overflow on any view, unit or scene",
+      "ok": true,
+      "detail": "27 units + 6 views"
+    },
+    {
+      "name": "ipad-1024x1366: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop-1280 home renders a heading",
+      "ok": true,
+      "detail": "The periodic table, one lecture stop at a time"
+    },
+    {
+      "name": "desktop-1280 review renders a heading",
+      "ok": true,
+      "detail": "Quick review"
+    },
+    {
+      "name": "desktop-1280 recall renders a heading",
+      "ok": true,
+      "detail": "Active recall"
+    },
+    {
+      "name": "desktop-1280 quiz renders a heading",
+      "ok": true,
+      "detail": "Practice quiz"
+    },
+    {
+      "name": "desktop-1280 lab renders a heading",
+      "ok": true,
+      "detail": "Trend lab"
+    },
+    {
+      "name": "desktop-1280 reference renders a heading",
+      "ok": true,
+      "detail": "Sources & audit"
+    },
+    {
+      "name": "desktop-1280: no horizontal overflow on any view, unit or scene",
+      "ok": true,
+      "detail": "27 units + 6 views"
+    },
+    {
+      "name": "desktop-1280: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop-1440 home renders a heading",
+      "ok": true,
+      "detail": "The periodic table, one lecture stop at a time"
+    },
+    {
+      "name": "desktop-1440 review renders a heading",
+      "ok": true,
+      "detail": "Quick review"
+    },
+    {
+      "name": "desktop-1440 recall renders a heading",
+      "ok": true,
+      "detail": "Active recall"
+    },
+    {
+      "name": "desktop-1440 quiz renders a heading",
+      "ok": true,
+      "detail": "Practice quiz"
+    },
+    {
+      "name": "desktop-1440 lab renders a heading",
+      "ok": true,
+      "detail": "Trend lab"
+    },
+    {
+      "name": "desktop-1440 reference renders a heading",
+      "ok": true,
+      "detail": "Sources & audit"
+    },
+    {
+      "name": "desktop-1440: no horizontal overflow on any view, unit or scene",
+      "ok": true,
+      "detail": "27 units + 6 views"
+    },
+    {
+      "name": "desktop-1440: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop-1920 home renders a heading",
+      "ok": true,
+      "detail": "The periodic table, one lecture stop at a time"
+    },
+    {
+      "name": "desktop-1920 review renders a heading",
+      "ok": true,
+      "detail": "Quick review"
+    },
+    {
+      "name": "desktop-1920 recall renders a heading",
+      "ok": true,
+      "detail": "Active recall"
+    },
+    {
+      "name": "desktop-1920 quiz renders a heading",
+      "ok": true,
+      "detail": "Practice quiz"
+    },
+    {
+      "name": "desktop-1920 lab renders a heading",
+      "ok": true,
+      "detail": "Trend lab"
+    },
+    {
+      "name": "desktop-1920 reference renders a heading",
+      "ok": true,
+      "detail": "Sources & audit"
+    },
+    {
+      "name": "desktop-1920: no horizontal overflow on any view, unit or scene",
+      "ok": true,
+      "detail": "27 units + 6 views"
+    },
+    {
+      "name": "desktop-1920: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phone: lecture-path drawer opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phone: Escape closes the drawer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pager points to the next lecture stop in lecture order",
+      "ok": true,
+      "detail": "#p1-rows-columns"
+    },
+    {
+      "name": "phone bottom bar shows stop position",
+      "ok": true,
+      "detail": "1 / 27"
+    },
+    {
+      "name": "player: Play starts playback",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "player: Pause freezes the clock",
+      "ok": true,
+      "detail": "0:00 / 0:26 vs 0:00 / 0:26"
+    },
+    {
+      "name": "player: Next step moves to step 2",
+      "ok": true,
+      "detail": "2. Period 2"
+    },
+    {
+      "name": "player: Restart returns to 0:00",
+      "ok": true,
+      "detail": "0:00 / 0:26"
+    },
+    {
+      "name": "player: speed can be set to 2×",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "player: scrubber seeks",
+      "ok": true,
+      "detail": "0:10 / 0:26"
+    },
+    {
+      "name": "player: Show me again replays the step",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "labels: Hidden removes diagram labels",
+      "ok": true,
+      "detail": "2 → 0"
+    },
+    {
+      "name": "labels: Quiz me hides labels behind tap targets",
+      "ok": true,
+      "detail": "2 hidden"
+    },
+    {
+      "name": "labels: tapping a quiz label reveals it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Simple words changes the caption",
+      "ok": true,
+      "detail": "Step 3 of 3 · IE₃. IE₃ = 7733 kJ/mol: th → Step 3 of 3 · IE₃. Now you have to dig i"
+    },
+    {
+      "name": "MCAT mode can be selected",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Story mode shows its progress bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "quiz: question 1 shows answer choices",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "quiz: feedback names the correct choice",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "quiz: answered count updates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "quiz: choosing the correct answer scores it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "quiz: progress persists after reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "recall: answer reveal offers self-marking",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reference: coverage audit lists the 484 lecture lines",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown hash shows a notice",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: k toggles play/pause",
+      "ok": true,
+      "detail": "Pause → Play"
+    },
+    {
+      "name": "functional run: no page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reduced motion: scene opens on its final frame, paused",
+      "ok": true,
+      "detail": "0:17 / 0:17"
+    },
+    {
+      "name": "iphone-393x852 dark mode renders without overflow or errors",
+      "ok": true,
+      "detail": "{\"docOverflow\":0,\"bad\":[]}"
+    },
+    {
+      "name": "desktop-1440 dark mode renders without overflow or errors",
+      "ok": true,
+      "detail": "{\"docOverflow\":0,\"bad\":[]}"
+    }
+  ],
+  "failures": [],
+  "warnings": [],
+  "sceneVisits": 450,
+  "screenshots": 163,
+  "finished": "2026-12-08T08:34:46.338Z",
+  "passed": 110,
+  "failed": 0
+}
