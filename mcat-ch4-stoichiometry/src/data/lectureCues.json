@@ -1,0 +1,5598 @@
+[
+{
+"id": "S01",
+"seq": 1,
+"title": "What are you actually counting?",
+"start": "00:00",
+"cues": [
+{
+"id": "S01-01",
+"t0": 0,
+"t1": 5,
+"start": "00:00",
+"end": "00:05",
+"text": "Welcome back to General Chemistry. Chapter 4 covers compounds and stoichiometry.",
+"kind": "lecture"
+},
+{
+"id": "S01-02",
+"t0": 5,
+"t1": 15,
+"start": "00:05",
+"end": "00:15",
+"text": "Why does this chapter give so many people trouble? Yusuf blames the way basic math gets taught.",
+"kind": "lecture"
+},
+{
+"id": "S01-03",
+"t0": 15,
+"t1": 25,
+"start": "00:15",
+"end": "00:25",
+"text": "Most of the work is algebra you already use. Put things above or below a fraction bar, multiply, divide and see what cancels.",
+"kind": "lecture"
+},
+{
+"id": "S01-04",
+"t0": 25,
+"t1": 30,
+"start": "00:25",
+"end": "00:30",
+"text": "Before calculating anything, sort out the words. Study note — Stoichiometry is figuring out how much of each substance goes into or comes out of a reaction.",
+"kind": "lecture"
+},
+{
+"id": "S01-05",
+"t0": 30,
+"t1": 40,
+"start": "00:30",
+"end": "00:40",
+"text": "Two similar-sounding words are coming up. What’s a molecule? What’s a mole?",
+"kind": "lecture"
+},
+{
+"id": "S01-06",
+"t0": 40,
+"t1": 55,
+"start": "00:40",
+"end": "00:55",
+"text": "Start small. Take two or more atoms and join them into a single group.",
+"kind": "lecture"
+},
+{
+"id": "S01-07",
+"t0": 55,
+"t1": 65,
+"start": "00:55",
+"end": "01:05",
+"text": "Class question — What kind of bond holds that group together?",
+"kind": "lecture"
+},
+{
+"id": "S01-08",
+"t0": 65,
+"t1": 70,
+"start": "01:05",
+"end": "01:10",
+"text": "No clear student answer comes through before Yusuf rules out a guess.",
+"kind": "lecture"
+},
+{
+"id": "S01-09",
+"t0": 70,
+"t1": 80,
+"start": "01:10",
+"end": "01:20",
+"text": "Covalent. The atoms share electrons. So what happens to salts under that definition?",
+"kind": "lecture"
+},
+{
+"id": "S01-10",
+"t0": 80,
+"t1": 85,
+"start": "01:20",
+"end": "01:25",
+"text": "A salt is a collection of charged particles called ions.",
+"kind": "lecture"
+},
+{
+"id": "S01-11",
+"t0": 85,
+"t1": 95,
+"start": "01:25",
+"end": "01:35",
+"text": "His notes make a point of excluding ordinary ionic solids from the category of discrete molecules.",
+"kind": "lecture"
+},
+{
+"id": "S01-12",
+"t0": 95,
+"t1": 105,
+"start": "01:35",
+"end": "01:45",
+"text": "You might casually say a molecule of sodium chloride (NaCl) or magnesium oxide (MgO). That wording gives the wrong picture for the solid.",
+"kind": "lecture"
+},
+{
+"id": "S01-13",
+"t0": 105,
+"t1": 110,
+"start": "01:45",
+"end": "01:50",
+"text": "Study note — Picture a repeating array of opposite charges. NaCl gives the 1∶1 ratio in that array. One such ratio is a formula unit.",
+"kind": "lecture"
+},
+{
+"id": "S01-14",
+"t0": 110,
+"t1": 115,
+"start": "01:50",
+"end": "01:55",
+"text": "Next term, molecular weight. Terminology — Yusuf uses this for the number you’ll use to get a molecule’s average mass in u.",
+"kind": "lecture"
+},
+{
+"id": "S01-15",
+"t0": 115,
+"t1": 120,
+"start": "01:55",
+"end": "02:00",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S01-16",
+"t0": 120,
+"t1": 125,
+"start": "02:00",
+"end": "02:05",
+"text": "Start with the atomic weights of the elements in your molecule.",
+"kind": "lecture"
+},
+{
+"id": "S01-17",
+"t0": 125,
+"t1": 130,
+"start": "02:05",
+"end": "02:10",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S01-18",
+"t0": 130,
+"t1": 135,
+"start": "02:10",
+"end": "02:15",
+"text": "Count every atom. If an element appears twice, its contribution goes in twice.",
+"kind": "lecture"
+},
+{
+"id": "S01-19",
+"t0": 135,
+"t1": 140,
+"start": "02:15",
+"end": "02:20",
+"text": "Question — What’s special about the words in that definition?",
+"kind": "lecture"
+},
+{
+"id": "S01-20",
+"t0": 140,
+"t1": 145,
+"start": "02:20",
+"end": "02:25",
+"text": "Someone jumps ahead to Avogadro. The name comes out sounding like an avocado, a joke that will come back.",
+"kind": "lecture"
+},
+{
+"id": "S01-21",
+"t0": 145,
+"t1": 155,
+"start": "02:25",
+"end": "02:35",
+"text": "The distinction Yusuf wants is atomic weight vs. atomic mass. What’s the difference?",
+"kind": "lecture"
+},
+{
+"id": "S01-22",
+"t0": 155,
+"t1": 160,
+"start": "02:35",
+"end": "02:40",
+"text": "The class points to the periodic table. Its atomic weight is a weighted average. Common isotopes count more than rare ones.",
+"kind": "lecture"
+},
+{
+"id": "S01-23",
+"t0": 160,
+"t1": 165,
+"start": "02:40",
+"end": "02:45",
+"text": "Study note — Isotopes are versions of one element with different neutron counts. A specific isotope has its own atomic mass.",
+"kind": "lecture"
+},
+{
+"id": "S01-24",
+"t0": 165,
+"t1": 175,
+"start": "02:45",
+"end": "02:55",
+"text": "Imagine having to check whether five carbons are carbon-12 and the sixth is carbon-14, then doing it all over again for the oxygens.",
+"kind": "lecture"
+},
+{
+"id": "S01-25",
+"t0": 175,
+"t1": 185,
+"start": "02:55",
+"end": "03:05",
+"text": "Luckily, ordinary questions let you use the table. Multiply each value by the count and add. Study note — Use isotope-specific data if the question supplies it.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S02",
+"seq": 2,
+"title": "Water, glucose and the missing 144",
+"start": "03:05",
+"cues": [
+{
+"id": "S02-01",
+"t0": 185,
+"t1": 190,
+"start": "03:05",
+"end": "03:10",
+"text": "Try H₂O. How much does one water molecule weigh on the atomic scale?",
+"kind": "lecture"
+},
+{
+"id": "S02-02",
+"t0": 190,
+"t1": 195,
+"start": "03:10",
+"end": "03:15",
+"text": "Find H and O on the periodic table.",
+"kind": "lecture"
+},
+{
+"id": "S02-03",
+"t0": 195,
+"t1": 200,
+"start": "03:15",
+"end": "03:20",
+"text": "Ask for each one separately. Use about 1 for hydrogen.",
+"kind": "lecture"
+},
+{
+"id": "S02-04",
+"t0": 200,
+"t1": 205,
+"start": "03:20",
+"end": "03:25",
+"text": "Oxygen is about 16. Somebody gets 18 for water.",
+"kind": "lecture"
+},
+{
+"id": "S02-05",
+"t0": 205,
+"t1": 210,
+"start": "03:25",
+"end": "03:30",
+"text": "Yusuf challenges the answer. Wouldn’t 1 + 16 give 17? The class spots the missing second H.",
+"kind": "lecture"
+},
+{
+"id": "S02-06",
+"t0": 210,
+"t1": 215,
+"start": "03:30",
+"end": "03:35",
+"text": "Right. 2(1) + 16 = 18. Now try glucose.",
+"kind": "lecture"
+},
+{
+"id": "S02-07",
+"t0": 215,
+"t1": 220,
+"start": "03:35",
+"end": "03:40",
+"text": "Does anyone remember it? Yusuf floats 144. Hold that guess until the arithmetic is done.",
+"kind": "lecture"
+},
+{
+"id": "S02-08",
+"t0": 220,
+"t1": 230,
+"start": "03:40",
+"end": "03:50",
+"text": "For C₆H₁₂O₆, read the small numbers as the counts of carbon, hydrogen and oxygen atoms. Set up 6(12) + 12(1) + 6(16).",
+"kind": "lecture"
+},
+{
+"id": "S02-09",
+"t0": 230,
+"t1": 235,
+"start": "03:50",
+"end": "03:55",
+"text": "Carbon first. Six lots of 12 give 72.",
+"kind": "lecture"
+},
+{
+"id": "S02-10",
+"t0": 235,
+"t1": 240,
+"start": "03:55",
+"end": "04:00",
+"text": "Add the 12 hydrogens and the running total becomes 84.",
+"kind": "lecture"
+},
+{
+"id": "S02-11",
+"t0": 240,
+"t1": 245,
+"start": "04:00",
+"end": "04:05",
+"text": "He works through 6 × 16 aloud, carrying the 3. Oxygen contributes 96.",
+"kind": "lecture"
+},
+{
+"id": "S02-12",
+"t0": 245,
+"t1": 255,
+"start": "04:05",
+"end": "04:15",
+"text": "Another guess of 140 gets rejected. Add 84 + 96 and you get 180.",
+"kind": "lecture"
+},
+{
+"id": "S02-13",
+"t0": 255,
+"t1": 260,
+"start": "04:15",
+"end": "04:20",
+"text": "What familiar molecule was he thinking of that weighs 144? He can’t place it.",
+"kind": "lecture"
+},
+{
+"id": "S02-14",
+"t0": 260,
+"t1": 270,
+"start": "04:20",
+"end": "04:30",
+"text": "A brief acknowledgment. No identification comes through.",
+"kind": "lecture"
+},
+{
+"id": "S02-15",
+"t0": 270,
+"t1": 280,
+"start": "04:30",
+"end": "04:40",
+"text": "He tries to move on, still bothered by that 144.",
+"kind": "lecture"
+},
+{
+"id": "S02-16",
+"t0": 280,
+"t1": 285,
+"start": "04:40",
+"end": "04:45",
+"text": "Someone points out that 12 carbon atoms alone would contribute 144. True, although that still leaves his mystery molecule unidentified.",
+"kind": "lecture"
+},
+{
+"id": "S02-17",
+"t0": 285,
+"t1": 290,
+"start": "04:45",
+"end": "04:50",
+"text": "That little multiplication problem is why he thinks the arithmetic is manageable.",
+"kind": "lecture"
+},
+{
+"id": "S02-18",
+"t0": 290,
+"t1": 295,
+"start": "04:50",
+"end": "04:55",
+"text": "What do we call the corresponding sum for an ionic compound? Use formula weight.",
+"kind": "lecture"
+},
+{
+"id": "S02-19",
+"t0": 295,
+"t1": 300,
+"start": "04:55",
+"end": "05:00",
+"text": "Same arithmetic. Study note — Count whatever appears in one formula unit.",
+"kind": "lecture"
+},
+{
+"id": "S02-20",
+"t0": 300,
+"t1": 305,
+"start": "05:00",
+"end": "05:05",
+"text": "Say molecular weight for magnesium chloride and he jokingly threatens to throw a chair. MgCl₂ has one Mg for every two Cl⁻ ions.",
+"kind": "lecture"
+},
+{
+"id": "S02-21",
+"t0": 305,
+"t1": 320,
+"start": "05:05",
+"end": "05:20",
+"text": "A strictly imaginary chair, he adds. He jokes someone would call it a hate crime and set Muslims back 50 years.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S03",
+"seq": 3,
+"title": "A classroom boundary, then back to chemistry",
+"start": "05:20",
+"cues": [
+{
+"id": "S03-01",
+"t0": 320,
+"t1": 330,
+"start": "05:20",
+"end": "05:30",
+"text": "Aside. He decides to address a YouTube comment directly.",
+"kind": "lecture"
+},
+{
+"id": "S03-02",
+"t0": 330,
+"t1": 345,
+"start": "05:30",
+"end": "05:45",
+"text": "A viewer had asked him to leave religion out of the lessons.",
+"kind": "lecture"
+},
+{
+"id": "S03-03",
+"t0": 345,
+"t1": 355,
+"start": "05:45",
+"end": "05:55",
+"text": "His answer is emphatic. He teaches independently, for free, with no institution directing the course.",
+"kind": "lecture"
+},
+{
+"id": "S03-04",
+"t0": 355,
+"t1": 365,
+"start": "05:55",
+"end": "06:05",
+"text": "He’s been fitting these classes into a packed schedule for years because he wants to help.",
+"kind": "lecture"
+},
+{
+"id": "S03-05",
+"t0": 365,
+"t1": 375,
+"start": "06:05",
+"end": "06:15",
+"text": "He objects to being asked to change his personal expression for a viewer’s comfort.",
+"kind": "lecture"
+},
+{
+"id": "S03-06",
+"t0": 375,
+"t1": 385,
+"start": "06:15",
+"end": "06:25",
+"text": "His blunt advice is to learn from the class or choose another teacher.",
+"kind": "lecture"
+},
+{
+"id": "S03-07",
+"t0": 385,
+"t1": 390,
+"start": "06:25",
+"end": "06:30",
+"text": "A brief attempt to return to molecular weight.",
+"kind": "lecture"
+},
+{
+"id": "S03-08",
+"t0": 390,
+"t1": 400,
+"start": "06:30",
+"end": "06:40",
+"text": "He pauses again to explain why the request crossed a line for him.",
+"kind": "lecture"
+},
+{
+"id": "S03-09",
+"t0": 400,
+"t1": 405,
+"start": "06:40",
+"end": "06:45",
+"text": "Working for an institution would be a different arrangement. Even then, he’d expect direction from the people who hired him.",
+"kind": "lecture"
+},
+{
+"id": "S03-10",
+"t0": 405,
+"t1": 415,
+"start": "06:45",
+"end": "06:55",
+"text": "He sees himself and his students as equals. That still leaves his personal life his own.",
+"kind": "lecture"
+},
+{
+"id": "S03-11",
+"t0": 415,
+"t1": 420,
+"start": "06:55",
+"end": "07:00",
+"text": "He intends to keep teaching in his own way.",
+"kind": "lecture"
+},
+{
+"id": "S03-12",
+"t0": 420,
+"t1": 425,
+"start": "07:00",
+"end": "07:05",
+"text": "He invites dissatisfied viewers to look elsewhere, then makes a case for his approach.",
+"kind": "lecture"
+},
+{
+"id": "S03-13",
+"t0": 425,
+"t1": 435,
+"start": "07:05",
+"end": "07:15",
+"text": "He has already gone through many of the available resources so his students can spend less time sorting through them.",
+"kind": "lecture"
+},
+{
+"id": "S03-14",
+"t0": 435,
+"t1": 440,
+"start": "07:15",
+"end": "07:20",
+"text": "He wraps up the aside and returns to the chemistry.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S04",
+"seq": 4,
+"title": "Why a mole can count anything",
+"start": "07:20",
+"cues": [
+{
+"id": "S04-01",
+"t0": 440,
+"t1": 450,
+"start": "07:20",
+"end": "07:30",
+"text": "We’ve worked out the weight of something incredibly small. How do we move from that to an amount we can handle?",
+"kind": "lecture"
+},
+{
+"id": "S04-02",
+"t0": 450,
+"t1": 460,
+"start": "07:30",
+"end": "07:40",
+"text": "That’s where the mole comes in.",
+"kind": "lecture"
+},
+{
+"id": "S04-03",
+"t0": 460,
+"t1": 465,
+"start": "07:40",
+"end": "07:45",
+"text": "A molecule is one object. A mole tells you how many objects you have.",
+"kind": "lecture"
+},
+{
+"id": "S04-04",
+"t0": 465,
+"t1": 470,
+"start": "07:45",
+"end": "07:50",
+"text": "The number starts with 6.02.",
+"kind": "lecture"
+},
+{
+"id": "S04-05",
+"t0": 470,
+"t1": 475,
+"start": "07:50",
+"end": "07:55",
+"text": "Yusuf polls the room about the last digit and favors 6.023. MCAT check — The usual four-significant-figure value is 6.022 × 10²³.",
+"kind": "correction"
+},
+{
+"id": "S04-06",
+"t0": 475,
+"t1": 485,
+"start": "07:55",
+"end": "08:05",
+"text": "He starts to call the 6.023 × 10²³ things moles, then corrects himself to molecules for a molecular sample.",
+"kind": "lecture"
+},
+{
+"id": "S04-07",
+"t0": 485,
+"t1": 495,
+"start": "08:05",
+"end": "08:15",
+"text": "Pause for notation. The constant has units of mol⁻¹, read as “per mole.”",
+"kind": "lecture"
+},
+{
+"id": "S04-08",
+"t0": 495,
+"t1": 500,
+"start": "08:15",
+"end": "08:20",
+"text": "One mole contains about 6.022 × 10²³ of whatever you specify.",
+"kind": "lecture"
+},
+{
+"id": "S04-09",
+"t0": 500,
+"t1": 505,
+"start": "08:20",
+"end": "08:25",
+"text": "Of what, though? Anything you decide to count.",
+"kind": "lecture"
+},
+{
+"id": "S04-10",
+"t0": 505,
+"t1": 510,
+"start": "08:25",
+"end": "08:30",
+"text": "That many individual hairs make a mole of hairs.",
+"kind": "lecture"
+},
+{
+"id": "S04-11",
+"t0": 510,
+"t1": 515,
+"start": "08:30",
+"end": "08:35",
+"text": "Switch to atoms and it’s a mole of atoms.",
+"kind": "lecture"
+},
+{
+"id": "S04-12",
+"t0": 515,
+"t1": 520,
+"start": "08:35",
+"end": "08:40",
+"text": "Count strands in a carpet and you have a mole of carpet strands. Same number each time.",
+"kind": "lecture"
+},
+{
+"id": "S04-13",
+"t0": 520,
+"t1": 530,
+"start": "08:40",
+"end": "08:50",
+"text": "The sheer size of that number tells you how tiny the ordinary objects of chemistry must be.",
+"kind": "lecture"
+},
+{
+"id": "S04-14",
+"t0": 530,
+"t1": 540,
+"start": "08:50",
+"end": "09:00",
+"text": "Where did this particular count come from? Yusuf reaches for a carbon example.",
+"kind": "lecture"
+},
+{
+"id": "S04-15",
+"t0": 540,
+"t1": 550,
+"start": "09:00",
+"end": "09:10",
+"text": "He’s unsure about the historical reference but remembers that carbon was involved.",
+"kind": "lecture"
+},
+{
+"id": "S04-16",
+"t0": 550,
+"t1": 555,
+"start": "09:10",
+"end": "09:15",
+"text": "Class question — Who has a periodic table open? What number is listed for carbon?",
+"kind": "lecture"
+},
+{
+"id": "S04-17",
+"t0": 555,
+"t1": 560,
+"start": "09:15",
+"end": "09:20",
+"text": "The class supplies 12.011. Imagine weighing out that many grams of ordinary carbon.",
+"kind": "lecture"
+},
+{
+"id": "S04-18",
+"t0": 560,
+"t1": 570,
+"start": "09:20",
+"end": "09:30",
+"text": "How many atoms are in that sample? Approximately one mole’s worth.",
+"kind": "lecture"
+},
+{
+"id": "S04-19",
+"t0": 570,
+"t1": 580,
+"start": "09:30",
+"end": "09:40",
+"text": "MCAT correction — He suggests this sample defined the count. The old reference was 12 g of pure carbon-12. Today 1 mol contains exactly 6.02214076 × 10²³ specified entities.",
+"kind": "correction"
+},
+{
+"id": "S04-20",
+"t0": 580,
+"t1": 585,
+"start": "09:40",
+"end": "09:45",
+"text": "Now hold the atom count steady. A mole of individual hydrogen atoms weighs about 1 g.",
+"kind": "lecture"
+},
+{
+"id": "S04-21",
+"t0": 585,
+"t1": 590,
+"start": "09:45",
+"end": "09:50",
+"text": "That same count of carbon atoms weighs about 12 g.",
+"kind": "lecture"
+},
+{
+"id": "S04-22",
+"t0": 590,
+"t1": 595,
+"start": "09:50",
+"end": "09:55",
+"text": "For oxygen atoms it’s about 16 g. Study note — Oxygen gas is O₂, so a mole of those molecules weighs about 32 g.",
+"kind": "lecture"
+},
+{
+"id": "S04-23",
+"t0": 595,
+"t1": 605,
+"start": "09:55",
+"end": "10:05",
+"text": "The count stays the same. The mass depends on which atoms you counted.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S05",
+"seq": 5,
+"title": "Why one glucose molecule and one mole both get 180",
+"start": "10:05",
+"cues": [
+{
+"id": "S05-01",
+"t0": 605,
+"t1": 615,
+"start": "10:05",
+"end": "10:15",
+"text": "He asks everyone to follow that one more time. Pick an element and gather one mole of its atoms.",
+"kind": "lecture"
+},
+{
+"id": "S05-02",
+"t0": 615,
+"t1": 620,
+"start": "10:15",
+"end": "10:20",
+"text": "The sample’s mass in grams has about the same numerical value as the atomic weight on the table.",
+"kind": "lecture"
+},
+{
+"id": "S05-03",
+"t0": 620,
+"t1": 625,
+"start": "10:20",
+"end": "10:25",
+"text": "What unit would you use for the mass of one atom? An atomic mass unit, abbreviated amu or u.",
+"kind": "lecture"
+},
+{
+"id": "S05-04",
+"t0": 625,
+"t1": 635,
+"start": "10:25",
+"end": "10:35",
+"text": "The giant count gets its name, Avogadro’s number. The avocado pronunciation returns.",
+"kind": "lecture"
+},
+{
+"id": "S05-05",
+"t0": 635,
+"t1": 645,
+"start": "10:35",
+"end": "10:45",
+"text": "Here’s the bridge between scales. Roughly 6.022 × 10²³ atomic mass units add up to 1 g.",
+"kind": "lecture"
+},
+{
+"id": "S05-06",
+"t0": 645,
+"t1": 650,
+"start": "10:45",
+"end": "10:50",
+"text": "Study note — That’s a mass conversion. Avogadro’s constant itself counts entities per mole. Keep those labels separate.",
+"kind": "lecture"
+},
+{
+"id": "S05-07",
+"t0": 650,
+"t1": 660,
+"start": "10:50",
+"end": "11:00",
+"text": "Can the same bridge work for a molecule made of several elements?",
+"kind": "lecture"
+},
+{
+"id": "S05-08",
+"t0": 660,
+"t1": 670,
+"start": "11:00",
+"end": "11:10",
+"text": "Yes. He catches himself switching between atomic mass and atomic weight as he returns to glucose.",
+"kind": "lecture"
+},
+{
+"id": "S05-09",
+"t0": 670,
+"t1": 675,
+"start": "11:10",
+"end": "11:15",
+"text": "Recall — How much did we get when we added up everything in C₆H₁₂O₆?",
+"kind": "lecture"
+},
+{
+"id": "S05-10",
+"t0": 675,
+"t1": 680,
+"start": "11:15",
+"end": "11:20",
+"text": "About 180 u per molecule.",
+"kind": "lecture"
+},
+{
+"id": "S05-11",
+"t0": 680,
+"t1": 690,
+"start": "11:20",
+"end": "11:30",
+"text": "He starts to call the ingredients molecular weights, then corrects it. We used the atomic weights of all the atoms.",
+"kind": "lecture"
+},
+{
+"id": "S05-12",
+"t0": 690,
+"t1": 700,
+"start": "11:30",
+"end": "11:40",
+"text": "Gather Avogadro’s number of those whole glucose molecules. You now have 1 mol of glucose.",
+"kind": "lecture"
+},
+{
+"id": "S05-13",
+"t0": 700,
+"t1": 710,
+"start": "11:40",
+"end": "11:50",
+"text": "Mind the abbreviation. Notation help — mol means mole, m can mean meter, and M will mean molarity. The handwritten symbols aren’t visible.",
+"kind": "lecture"
+},
+{
+"id": "S05-14",
+"t0": 710,
+"t1": 720,
+"start": "11:50",
+"end": "12:00",
+"text": "Scale up the count and the mass together. One mole of glucose weighs about 180 g.",
+"kind": "lecture"
+},
+{
+"id": "S05-15",
+"t0": 720,
+"t1": 725,
+"start": "12:00",
+"end": "12:05",
+"text": "How heavy is a gram? Picture a small paper clip.",
+"kind": "lecture"
+},
+{
+"id": "S05-16",
+"t0": 725,
+"t1": 730,
+"start": "12:05",
+"end": "12:10",
+"text": "He asks who bakes. If you weigh ingredients, you’ve seen just how small a gram is.",
+"kind": "lecture"
+},
+{
+"id": "S05-17",
+"t0": 730,
+"t1": 735,
+"start": "12:10",
+"end": "12:15",
+"text": "He deliberately leaves another possible reference for a gram unsaid.",
+"kind": "lecture"
+},
+{
+"id": "S05-18",
+"t0": 735,
+"t1": 745,
+"start": "12:15",
+"end": "12:25",
+"text": "Now picture the weight of about 180 paper clips. All those glucose molecules together weigh only that much.",
+"kind": "lecture"
+},
+{
+"id": "S05-19",
+"t0": 745,
+"t1": 755,
+"start": "12:25",
+"end": "12:35",
+"text": "This is why chemists use moles. They let us talk about amounts that make sense in our hands.",
+"kind": "lecture"
+},
+{
+"id": "S05-20",
+"t0": 755,
+"t1": 765,
+"start": "12:35",
+"end": "12:45",
+"text": "For carbon, imagine holding about 12 g of pure graphite. You can actually see it and feel its weight.",
+"kind": "lecture"
+},
+{
+"id": "S05-21",
+"t0": 765,
+"t1": 775,
+"start": "12:45",
+"end": "12:55",
+"text": "A check-in and a brief captioned snort.",
+"kind": "lecture"
+},
+{
+"id": "S05-22",
+"t0": 775,
+"t1": 785,
+"start": "12:55",
+"end": "13:05",
+"text": "Now go backward. What did we really mean when we said 1 mol of glucose weighs 180 g?",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S06",
+"seq": 6,
+"title": "Let the units show you which way to go",
+"start": "13:05",
+"cues": [
+{
+"id": "S06-01",
+"t0": 785,
+"t1": 795,
+"start": "13:05",
+"end": "13:15",
+"text": "Start with the huge number of glucose molecules in one mole.",
+"kind": "lecture"
+},
+{
+"id": "S06-02",
+"t0": 795,
+"t1": 800,
+"start": "13:15",
+"end": "13:20",
+"text": "That count per mole is constant.",
+"kind": "lecture"
+},
+{
+"id": "S06-03",
+"t0": 800,
+"t1": 805,
+"start": "13:20",
+"end": "13:25",
+"text": "Molecules of what? Glucose.",
+"kind": "lecture"
+},
+{
+"id": "S06-04",
+"t0": 805,
+"t1": 815,
+"start": "13:25",
+"end": "13:35",
+"text": "Per mole of water? He catches the mismatch. Keep glucose on both sides of this conversion.",
+"kind": "lecture"
+},
+{
+"id": "S06-05",
+"t0": 815,
+"t1": 825,
+"start": "13:35",
+"end": "13:45",
+"text": "Now pair that count with a second fact.",
+"kind": "lecture"
+},
+{
+"id": "S06-06",
+"t0": 825,
+"t1": 830,
+"start": "13:45",
+"end": "13:50",
+"text": "How much does each individual glucose molecule contribute?",
+"kind": "lecture"
+},
+{
+"id": "S06-07",
+"t0": 830,
+"t1": 840,
+"start": "13:50",
+"end": "14:00",
+"text": "About 180 u for each molecule of C₆H₁₂O₆.",
+"kind": "lecture"
+},
+{
+"id": "S06-08",
+"t0": 840,
+"t1": 850,
+"start": "14:00",
+"end": "14:10",
+"text": "Multiply (molecules/mol) by (180 u/molecule). One molecule label is upstairs and one downstairs, so they cancel.",
+"kind": "lecture"
+},
+{
+"id": "S06-09",
+"t0": 850,
+"t1": 855,
+"start": "14:10",
+"end": "14:15",
+"text": "You’re left with a huge number of u per mole. Convert u to grams and you get 180 g/mol.",
+"kind": "lecture"
+},
+{
+"id": "S06-10",
+"t0": 855,
+"t1": 865,
+"start": "14:15",
+"end": "14:25",
+"text": "That’s the arithmetic underneath the shortcut. Now put it to work.",
+"kind": "lecture"
+},
+{
+"id": "S06-11",
+"t0": 865,
+"t1": 875,
+"start": "14:25",
+"end": "14:35",
+"text": "Suppose the question gives you a sample and asks how many moles are in it.",
+"kind": "lecture"
+},
+{
+"id": "S06-12",
+"t0": 875,
+"t1": 885,
+"start": "14:35",
+"end": "14:45",
+"text": "Start with the mass you actually have. What do you divide it by? He asks twice.",
+"kind": "lecture"
+},
+{
+"id": "S06-13",
+"t0": 885,
+"t1": 895,
+"start": "14:45",
+"end": "14:55",
+"text": "Molar mass. That’s how many grams go into one mole of this substance.",
+"kind": "lecture"
+},
+{
+"id": "S06-14",
+"t0": 895,
+"t1": 905,
+"start": "14:55",
+"end": "15:05",
+"text": "Study note — Think “How many 180 g portions fit in my sample?” Moles = sample mass (g) ÷ molar mass (g/mol).",
+"kind": "lecture"
+},
+{
+"id": "S06-15",
+"t0": 905,
+"t1": 910,
+"start": "15:05",
+"end": "15:10",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S06-16",
+"t0": 910,
+"t1": 920,
+"start": "15:10",
+"end": "15:20",
+"text": "One glucose molecule has a mass of about 180 u. A whole mole has a mass of about 180 g. Same digits, very different amounts.",
+"kind": "lecture"
+},
+{
+"id": "S06-17",
+"t0": 920,
+"t1": 930,
+"start": "15:20",
+"end": "15:30",
+"text": "Correction — The captioned shortcut reverses the count conversion here. Going from individual molecules to the number of moles requires division by Avogadro’s number.",
+"kind": "lecture"
+},
+{
+"id": "S06-18",
+"t0": 930,
+"t1": 940,
+"start": "15:30",
+"end": "15:40",
+"text": "Yusuf admits the chapter takes more thought than his opening suggested. The multiplication is easy once you can explain the setup.",
+"kind": "lecture"
+},
+{
+"id": "S06-19",
+"t0": 940,
+"t1": 945,
+"start": "15:40",
+"end": "15:45",
+"text": "He checks whether everyone can follow the underlying math.",
+"kind": "lecture"
+},
+{
+"id": "S06-20",
+"t0": 945,
+"t1": 950,
+"start": "15:45",
+"end": "15:50",
+"text": "Student question — Could you repeat that last part about multiplying versus dividing?",
+"kind": "lecture"
+},
+{
+"id": "S06-21",
+"t0": 950,
+"t1": 960,
+"start": "15:50",
+"end": "16:00",
+"text": "Important correction — The captioned reply again has both directions backward. Particles ÷ 6.022 × 10²³ → moles. Moles × 6.022 × 10²³ → particles.",
+"kind": "correction"
+},
+{
+"id": "S06-22",
+"t0": 960,
+"t1": 970,
+"start": "16:00",
+"end": "16:10",
+"text": "Quick check — You start with 2 mol. Should that be a tiny fraction of a molecule? No. You have about 1.204 × 10²⁴ molecules.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S07",
+"seq": 7,
+"title": "Worked example · You have 48 g of glucose",
+"start": "16:10",
+"cues": [
+{
+"id": "S07-01",
+"t0": 970,
+"t1": 980,
+"start": "16:10",
+"end": "16:20",
+"text": "Yusuf pauses over where to go next. Time to turn that mass ratio into an actual problem.",
+"kind": "lecture"
+},
+{
+"id": "S07-02",
+"t0": 980,
+"t1": 985,
+"start": "16:20",
+"end": "16:25",
+"text": "The idea is to compare the mass on your scale with the mass of one mole.",
+"kind": "lecture"
+},
+{
+"id": "S07-03",
+"t0": 985,
+"t1": 995,
+"start": "16:25",
+"end": "16:35",
+"text": "He clarifies what the earlier equals sign meant. The numbers match when you use the appropriate units.",
+"kind": "lecture"
+},
+{
+"id": "S07-04",
+"t0": 995,
+"t1": 1000,
+"start": "16:35",
+"end": "16:40",
+"text": "One molecule weighs a tiny fraction of what an entire mole weighs. Now try the calculation.",
+"kind": "lecture"
+},
+{
+"id": "S07-05",
+"t0": 1000,
+"t1": 1010,
+"start": "16:40",
+"end": "16:50",
+"text": "Given — You weighed out 48 g of glucose.",
+"kind": "lecture"
+},
+{
+"id": "S07-06",
+"t0": 1010,
+"t1": 1015,
+"start": "16:50",
+"end": "16:55",
+"text": "Imagine telling a chemist that. They want the amount in moles. What do you tell them?",
+"kind": "lecture"
+},
+{
+"id": "S07-07",
+"t0": 1015,
+"t1": 1025,
+"start": "16:55",
+"end": "17:05",
+"text": "Take your sample mass and divide by the molar mass. Let’s find the denominator again.",
+"kind": "lecture"
+},
+{
+"id": "S07-08",
+"t0": 1025,
+"t1": 1030,
+"start": "17:05",
+"end": "17:10",
+"text": "Get C₆H₁₂O₆ in front of you.",
+"kind": "lecture"
+},
+{
+"id": "S07-09",
+"t0": 1030,
+"t1": 1035,
+"start": "17:10",
+"end": "17:15",
+"text": "If it’s hard to keep track of the numbers, organize them together.",
+"kind": "lecture"
+},
+{
+"id": "S07-10",
+"t0": 1035,
+"t1": 1040,
+"start": "17:15",
+"end": "17:20",
+"text": "First list how many of each atom you have. C → 6, H → 12, O → 6.",
+"kind": "lecture"
+},
+{
+"id": "S07-11",
+"t0": 1040,
+"t1": 1045,
+"start": "17:20",
+"end": "17:25",
+"text": "Pair each count with that element’s atomic weight.",
+"kind": "lecture"
+},
+{
+"id": "S07-12",
+"t0": 1045,
+"t1": 1055,
+"start": "17:25",
+"end": "17:35",
+"text": "Think of three columns. Which element? How many copies? How much per copy?",
+"kind": "lecture"
+},
+{
+"id": "S07-13",
+"t0": 1055,
+"t1": 1060,
+"start": "17:35",
+"end": "17:40",
+"text": "Use the rounded values C ≈ 12, H ≈ 1, O ≈ 16.",
+"kind": "lecture"
+},
+{
+"id": "S07-14",
+"t0": 1060,
+"t1": 1065,
+"start": "17:40",
+"end": "17:45",
+"text": "Multiply across. Carbon gives 6 × 12 = 72. Hydrogen gives 12 × 1 = 12.",
+"kind": "lecture"
+},
+{
+"id": "S07-15",
+"t0": 1065,
+"t1": 1070,
+"start": "17:45",
+"end": "17:50",
+"text": "Oxygen adds 6 × 16 = 96.",
+"kind": "lecture"
+},
+{
+"id": "S07-16",
+"t0": 1070,
+"t1": 1075,
+"start": "17:50",
+"end": "17:55",
+"text": "Add down the column. 72 + 12 + 96 = 180.",
+"kind": "lecture"
+},
+{
+"id": "S07-17",
+"t0": 1075,
+"t1": 1080,
+"start": "17:55",
+"end": "18:00",
+"text": "180 grams per what? Per mole.",
+"kind": "lecture"
+},
+{
+"id": "S07-18",
+"t0": 1080,
+"t1": 1085,
+"start": "18:00",
+"end": "18:05",
+"text": "Zoom back in and it’s about 180 u per glucose molecule.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S08",
+"seq": 8,
+"title": "Why the same ratio works for grams per mole",
+"start": "18:05",
+"cues": [
+{
+"id": "S08-01",
+"t0": 1085,
+"t1": 1090,
+"start": "18:05",
+"end": "18:10",
+"text": "Yusuf calls the next move a little magic trick.",
+"kind": "lecture"
+},
+{
+"id": "S08-02",
+"t0": 1090,
+"t1": 1095,
+"start": "18:10",
+"end": "18:15",
+"text": "Start with the fraction 180 u / 1 molecule.",
+"kind": "lecture"
+},
+{
+"id": "S08-03",
+"t0": 1095,
+"t1": 1100,
+"start": "18:15",
+"end": "18:20",
+"text": "Multiply the top and bottom by the same large count, Avogadro’s number.",
+"kind": "lecture"
+},
+{
+"id": "S08-04",
+"t0": 1100,
+"t1": 1110,
+"start": "18:20",
+"end": "18:30",
+"text": "Upstairs, that many copies of 180 u have a combined mass of about 180 g.",
+"kind": "lecture"
+},
+{
+"id": "S08-05",
+"t0": 1110,
+"t1": 1115,
+"start": "18:30",
+"end": "18:35",
+"text": "Downstairs, what do you call that many individual molecules?",
+"kind": "lecture"
+},
+{
+"id": "S08-06",
+"t0": 1115,
+"t1": 1120,
+"start": "18:35",
+"end": "18:40",
+"text": "Exactly one mole of molecules.",
+"kind": "lecture"
+},
+{
+"id": "S08-07",
+"t0": 1120,
+"t1": 1125,
+"start": "18:40",
+"end": "18:45",
+"text": "So the ratio now reads 180 g for every mole of glucose.",
+"kind": "lecture"
+},
+{
+"id": "S08-08",
+"t0": 1125,
+"t1": 1130,
+"start": "18:45",
+"end": "18:50",
+"text": "How did we change the scale without changing the ratio?",
+"kind": "lecture"
+},
+{
+"id": "S08-09",
+"t0": 1130,
+"t1": 1135,
+"start": "18:50",
+"end": "18:55",
+"text": "Multiplying top and bottom by the same number amounts to multiplying by one.",
+"kind": "lecture"
+},
+{
+"id": "S08-10",
+"t0": 1135,
+"t1": 1145,
+"start": "18:55",
+"end": "19:05",
+"text": "That’s why the molecule-scale and mole-scale versions carry the same numerical value at this precision.",
+"kind": "lecture"
+},
+{
+"id": "S08-11",
+"t0": 1145,
+"t1": 1150,
+"start": "19:05",
+"end": "19:10",
+"text": "Class question — What do we call the factor sitting in the middle?",
+"kind": "lecture"
+},
+{
+"id": "S08-12",
+"t0": 1150,
+"t1": 1160,
+"start": "19:10",
+"end": "19:20",
+"text": "A conversion factor. Study note — Write two equivalent amounts as a fraction, like 1 mol glucose over 180 g glucose.",
+"kind": "lecture"
+},
+{
+"id": "S08-13",
+"t0": 1160,
+"t1": 1170,
+"start": "19:20",
+"end": "19:30",
+"text": "His claim is that if you can explain the conversion factor, you understand the whole chapter. There’s a short caption gap before the recap.",
+"kind": "lecture"
+},
+{
+"id": "S08-14",
+"t0": 1170,
+"t1": 1180,
+"start": "19:30",
+"end": "19:40",
+"text": "When we totaled the atomic weights, we found the mass in u for one molecule first.",
+"kind": "lecture"
+},
+{
+"id": "S08-15",
+"t0": 1180,
+"t1": 1190,
+"start": "19:40",
+"end": "19:50",
+"text": "Scaling up explains why we can use that same 180 as grams per mole.",
+"kind": "lecture"
+},
+{
+"id": "S08-16",
+"t0": 1190,
+"t1": 1195,
+"start": "19:50",
+"end": "19:55",
+"text": "Back to 48 g of glucose. We know the mass of one mole now.",
+"kind": "lecture"
+},
+{
+"id": "S08-17",
+"t0": 1195,
+"t1": 1205,
+"start": "19:55",
+"end": "20:05",
+"text": "Divide 48 g by 180 g/mol.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S09",
+"seq": 9,
+"title": "Flip the fraction, then estimate without a calculator",
+"start": "20:05",
+"cues": [
+{
+"id": "S09-01",
+"t0": 1205,
+"t1": 1210,
+"start": "20:05",
+"end": "20:10",
+"text": "Yusuf dislikes dividing by a fraction. Think of the denominator as 180 g over 1 mol.",
+"kind": "lecture"
+},
+{
+"id": "S09-02",
+"t0": 1210,
+"t1": 1215,
+"start": "20:10",
+"end": "20:15",
+"text": "What’s the easier equivalent operation? Multiply by its reciprocal, meaning flip the fraction.",
+"kind": "lecture"
+},
+{
+"id": "S09-03",
+"t0": 1215,
+"t1": 1225,
+"start": "20:15",
+"end": "20:25",
+"text": "Write 48 g glucose × (1 mol glucose / 180 g glucose).",
+"kind": "lecture"
+},
+{
+"id": "S09-04",
+"t0": 1225,
+"t1": 1230,
+"start": "20:25",
+"end": "20:30",
+"text": "He insists on naming the substance. One mole of what? Glucose.",
+"kind": "lecture"
+},
+{
+"id": "S09-05",
+"t0": 1230,
+"t1": 1240,
+"start": "20:30",
+"end": "20:40",
+"text": "Grams cancel. What survives is 48/180 mol.",
+"kind": "lecture"
+},
+{
+"id": "S09-06",
+"t0": 1240,
+"t1": 1245,
+"start": "20:40",
+"end": "20:45",
+"text": "Keep C₆H₁₂O₆ next to that answer. What’s the whole process called?",
+"kind": "lecture"
+},
+{
+"id": "S09-07",
+"t0": 1245,
+"t1": 1250,
+"start": "20:45",
+"end": "20:50",
+"text": "Dimensional analysis.",
+"kind": "lecture"
+},
+{
+"id": "S09-08",
+"t0": 1250,
+"t1": 1255,
+"start": "20:50",
+"end": "20:55",
+"text": "Move toward the unit the question wants by canceling unwanted units one step at a time.",
+"kind": "lecture"
+},
+{
+"id": "S09-09",
+"t0": 1255,
+"t1": 1260,
+"start": "20:55",
+"end": "21:00",
+"text": "We’ve got moles. Can anyone make the fraction simpler?",
+"kind": "lecture"
+},
+{
+"id": "S09-10",
+"t0": 1260,
+"t1": 1265,
+"start": "21:00",
+"end": "21:05",
+"text": "Halve both numbers. 48/180 → 24/90.",
+"kind": "lecture"
+},
+{
+"id": "S09-11",
+"t0": 1265,
+"t1": 1270,
+"start": "21:05",
+"end": "21:10",
+"text": "Halve both again. 24/90 → 12/45.",
+"kind": "lecture"
+},
+{
+"id": "S09-12",
+"t0": 1270,
+"t1": 1275,
+"start": "21:10",
+"end": "21:15",
+"text": "What can divide both 12 and 45?",
+"kind": "lecture"
+},
+{
+"id": "S09-13",
+"t0": 1275,
+"t1": 1280,
+"start": "21:15",
+"end": "21:20",
+"text": "The class picks 3. Now you have 4/15.",
+"kind": "lecture"
+},
+{
+"id": "S09-14",
+"t0": 1280,
+"t1": 1285,
+"start": "21:20",
+"end": "21:25",
+"text": "Can that reduce any further? No. What does it look like as a decimal?",
+"kind": "lecture"
+},
+{
+"id": "S09-15",
+"t0": 1285,
+"t1": 1295,
+"start": "21:25",
+"end": "21:35",
+"text": "Put the calculator away. Try it in your head.",
+"kind": "lecture"
+},
+{
+"id": "S09-16",
+"t0": 1295,
+"t1": 1300,
+"start": "21:35",
+"end": "21:40",
+"text": "He wants an estimate. A student suggests something just below a third.",
+"kind": "lecture"
+},
+{
+"id": "S09-17",
+"t0": 1300,
+"t1": 1305,
+"start": "21:40",
+"end": "21:45",
+"text": "He briefly switches to above a third. The class pulls him back. 4/15 < 5/15 = 1/3.",
+"kind": "lecture"
+},
+{
+"id": "S09-18",
+"t0": 1305,
+"t1": 1315,
+"start": "21:45",
+"end": "21:55",
+"text": "The decimal guesses in the captions are muddled. Math check — Keep the fraction for now.",
+"kind": "lecture"
+},
+{
+"id": "S09-19",
+"t0": 1315,
+"t1": 1325,
+"start": "21:55",
+"end": "22:05",
+"text": "Compare 4 × 3 = 12 with 4 × 4 = 16. Which is closer to 15?",
+"kind": "lecture"
+},
+{
+"id": "S09-20",
+"t0": 1325,
+"t1": 1330,
+"start": "22:05",
+"end": "22:10",
+"text": "It’s 16. Study note — That puts 4/15 closer to a quarter than to a third. The actual reply is unclear.",
+"kind": "lecture"
+},
+{
+"id": "S09-21",
+"t0": 1330,
+"t1": 1335,
+"start": "22:10",
+"end": "22:15",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S09-22",
+"t0": 1335,
+"t1": 1340,
+"start": "22:15",
+"end": "22:20",
+"text": "He starts to demonstrate long division for 4 ÷ 15.",
+"kind": "lecture"
+},
+{
+"id": "S09-23",
+"t0": 1340,
+"t1": 1350,
+"start": "22:20",
+"end": "22:30",
+"text": "Put a decimal after 4 and bring down a zero. Fifteen goes into 40 twice. Subtract 30 and you have 10 left.",
+"kind": "lecture"
+},
+{
+"id": "S09-24",
+"t0": 1350,
+"t1": 1355,
+"start": "22:30",
+"end": "22:35",
+"text": "He hesitates about the direction. Finish the math — Bring down another zero. 100 − 6(15) = 10 again, so the 6 repeats.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S10",
+"seq": 10,
+"title": "Estimate by rounding in opposite directions",
+"start": "22:35",
+"cues": [
+{
+"id": "S10-01",
+"t0": 1355,
+"t1": 1365,
+"start": "22:35",
+"end": "22:45",
+"text": "Here’s the faster MCAT approach he prefers. Return to the original 48/180.",
+"kind": "lecture"
+},
+{
+"id": "S10-02",
+"t0": 1365,
+"t1": 1375,
+"start": "22:45",
+"end": "22:55",
+"text": "Pretend 48 is an easier 50.",
+"kind": "lecture"
+},
+{
+"id": "S10-03",
+"t0": 1375,
+"t1": 1380,
+"start": "22:55",
+"end": "23:00",
+"text": "Now 50/180 simplifies to 5/18.",
+"kind": "lecture"
+},
+{
+"id": "S10-04",
+"t0": 1380,
+"t1": 1385,
+"start": "23:00",
+"end": "23:05",
+"text": "Question — Is this estimate a little too high or a little too low?",
+"kind": "lecture"
+},
+{
+"id": "S10-05",
+"t0": 1385,
+"t1": 1395,
+"start": "23:05",
+"end": "23:15",
+"text": "Too high. You made the top of the fraction bigger.",
+"kind": "lecture"
+},
+{
+"id": "S10-06",
+"t0": 1395,
+"t1": 1400,
+"start": "23:15",
+"end": "23:20",
+"text": "How can you bring an overestimate back down?",
+"kind": "lecture"
+},
+{
+"id": "S10-07",
+"t0": 1400,
+"t1": 1405,
+"start": "23:20",
+"end": "23:25",
+"text": "Increase the bottom. This time you’ll make a proportionally bigger change.",
+"kind": "lecture"
+},
+{
+"id": "S10-08",
+"t0": 1405,
+"t1": 1410,
+"start": "23:25",
+"end": "23:30",
+"text": "Replace 18 with 20. Now you have 5/20.",
+"kind": "lecture"
+},
+{
+"id": "S10-09",
+"t0": 1410,
+"t1": 1415,
+"start": "23:30",
+"end": "23:35",
+"text": "That’s exactly ¼, or 0.25.",
+"kind": "lecture"
+},
+{
+"id": "S10-10",
+"t0": 1415,
+"t1": 1420,
+"start": "23:35",
+"end": "23:40",
+"text": "This adjustment overshoots in the other direction. The denominator grew enough to put you below the true answer.",
+"kind": "lecture"
+},
+{
+"id": "S10-11",
+"t0": 1420,
+"t1": 1425,
+"start": "23:40",
+"end": "23:45",
+"text": "So you’re looking for something a little above ¼.",
+"kind": "lecture"
+},
+{
+"id": "S10-12",
+"t0": 1425,
+"t1": 1430,
+"start": "23:45",
+"end": "23:50",
+"text": "What’s the upper bound from earlier? ⅓.",
+"kind": "lecture"
+},
+{
+"id": "S10-13",
+"t0": 1430,
+"t1": 1435,
+"start": "23:50",
+"end": "23:55",
+"text": "The answer lies between 0.25 and 0.333… mol.",
+"kind": "lecture"
+},
+{
+"id": "S10-14",
+"t0": 1435,
+"t1": 1440,
+"start": "23:55",
+"end": "24:00",
+"text": "This is the kind of estimating he wants the class to practice.",
+"kind": "lecture"
+},
+{
+"id": "S10-15",
+"t0": 1440,
+"t1": 1445,
+"start": "24:00",
+"end": "24:05",
+"text": "What was the answer again? The decimal is unclear in the captions.",
+"kind": "lecture"
+},
+{
+"id": "S10-16",
+"t0": 1445,
+"t1": 1450,
+"start": "24:05",
+"end": "24:10",
+"text": "Math check — 4/15 = 0.2666… mol ≈ 0.27 mol. A value like 0.025 would be ten times too small even for the lower bound.",
+"kind": "lecture"
+},
+{
+"id": "S10-17",
+"t0": 1450,
+"t1": 1455,
+"start": "24:10",
+"end": "24:15",
+"text": "He expects many answer choices to be spaced far enough apart for estimation. Study note — Check how close your choices actually are.",
+"kind": "lecture"
+},
+{
+"id": "S10-18",
+"t0": 1455,
+"t1": 1460,
+"start": "24:15",
+"end": "24:20",
+"text": "He thinks estimating is the hardest part here.",
+"kind": "lecture"
+},
+{
+"id": "S10-19",
+"t0": 1460,
+"t1": 1470,
+"start": "24:20",
+"end": "24:30",
+"text": "He previews doing logarithms by hand. Coverage note — No worked logarithm lesson appears later in these captions.",
+"kind": "lecture"
+},
+{
+"id": "S10-20",
+"t0": 1470,
+"t1": 1475,
+"start": "24:30",
+"end": "24:35",
+"text": "It’s fine to keep the exact fraction in this example.",
+"kind": "lecture"
+},
+{
+"id": "S10-21",
+"t0": 1475,
+"t1": 1485,
+"start": "24:35",
+"end": "24:45",
+"text": "48/180 mol glucose. Make sure you can explain how the grams disappeared.",
+"kind": "lecture"
+},
+{
+"id": "S10-22",
+"t0": 1485,
+"t1": 1490,
+"start": "24:45",
+"end": "24:50",
+"text": "A last check that everyone knows what the answer measures.",
+"kind": "lecture"
+},
+{
+"id": "S10-23",
+"t0": 1490,
+"t1": 1500,
+"start": "24:50",
+"end": "25:00",
+"text": "A brief complaint about how uncomfortable his shoes are.",
+"kind": "lecture"
+},
+{
+"id": "S10-24",
+"t0": 1500,
+"t1": 1505,
+"start": "25:00",
+"end": "25:05",
+"text": "A short acknowledgment, then a break in the captions.",
+"kind": "lecture"
+},
+{
+"id": "S10-25",
+"t0": 1505,
+"t1": 1510,
+"start": "25:05",
+"end": "25:10",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+}
+]
+},
+{
+"id": "S11",
+"seq": 11,
+"title": "Equivalents · What part of the reaction matters to you?",
+"start": "25:10",
+"cues": [
+{
+"id": "S11-01",
+"t0": 1510,
+"t1": 1520,
+"start": "25:10",
+"end": "25:20",
+"text": "Stoichiometry keeps asking what amount of one thing matches a given amount of another.",
+"kind": "lecture"
+},
+{
+"id": "S11-02",
+"t0": 1520,
+"t1": 1530,
+"start": "25:20",
+"end": "25:30",
+"text": "A class acknowledgment. The next term is equivalent weight.",
+"kind": "lecture"
+},
+{
+"id": "S11-03",
+"t0": 1530,
+"t1": 1545,
+"start": "25:30",
+"end": "25:45",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S11-04",
+"t0": 1545,
+"t1": 1555,
+"start": "25:45",
+"end": "25:55",
+"text": "Back up. What is an equivalent in the first place?",
+"kind": "lecture"
+},
+{
+"id": "S11-05",
+"t0": 1555,
+"t1": 1565,
+"start": "25:55",
+"end": "26:05",
+"text": "Ask how many moles of the particular thing you care about are involved.",
+"kind": "lecture"
+},
+{
+"id": "S11-06",
+"t0": 1565,
+"t1": 1575,
+"start": "26:05",
+"end": "26:15",
+"text": "Yusuf relates the amount produced to a single molecule. Unit clarification — Use particles per molecule, or moles of the target per mole of substance. Use the same scale on both sides.",
+"kind": "lecture"
+},
+{
+"id": "S11-07",
+"t0": 1575,
+"t1": 1585,
+"start": "26:15",
+"end": "26:25",
+"text": "Start with an acid. Suppose the thing we care about is H⁺, a hydrogen ion or proton. An acid can donate H⁺.",
+"kind": "lecture"
+},
+{
+"id": "S11-08",
+"t0": 1585,
+"t1": 1595,
+"start": "26:25",
+"end": "26:35",
+"text": "H₂SO₄ can donate two protons per molecule. For complete neutralization, that’s 2 equivalents per mole.",
+"kind": "lecture"
+},
+{
+"id": "S11-09",
+"t0": 1595,
+"t1": 1600,
+"start": "26:35",
+"end": "26:40",
+"text": "Change what you’re counting. In oxidation, an atom or ion loses electrons. How many does magnesium lose to become Mg²⁺?",
+"kind": "lecture"
+},
+{
+"id": "S11-10",
+"t0": 1600,
+"t1": 1605,
+"start": "26:40",
+"end": "26:45",
+"text": "Two. Written out — Mg → Mg²⁺ + 2e⁻. Each mole of Mg that reacts gives up two moles of electrons.",
+"kind": "lecture"
+},
+{
+"id": "S11-11",
+"t0": 1605,
+"t1": 1610,
+"start": "26:45",
+"end": "26:50",
+"text": "Same count of two, different target.",
+"kind": "lecture"
+},
+{
+"id": "S11-12",
+"t0": 1610,
+"t1": 1615,
+"start": "26:50",
+"end": "26:55",
+"text": "Equivalent weight starts with the molar mass.",
+"kind": "lecture"
+},
+{
+"id": "S11-13",
+"t0": 1615,
+"t1": 1620,
+"start": "26:55",
+"end": "27:00",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S11-14",
+"t0": 1620,
+"t1": 1625,
+"start": "27:00",
+"end": "27:05",
+"text": "Divide it by n.",
+"kind": "lecture"
+},
+{
+"id": "S11-15",
+"t0": 1625,
+"t1": 1635,
+"start": "27:05",
+"end": "27:15",
+"text": "Here n means the number of units of interest transferred by one reacting particle.",
+"kind": "lecture"
+},
+{
+"id": "S11-16",
+"t0": 1635,
+"t1": 1640,
+"start": "27:15",
+"end": "27:20",
+"text": "Study note — In bulk units, (g/mol) ÷ (equivalents/mol) = g/equivalent. It tells you what mass supplies one equivalent.",
+"kind": "lecture"
+},
+{
+"id": "S11-17",
+"t0": 1640,
+"t1": 1655,
+"start": "27:20",
+"end": "27:35",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S11-18",
+"t0": 1655,
+"t1": 1660,
+"start": "27:35",
+"end": "27:40",
+"text": "Try carbonic acid, H₂CO₃.",
+"kind": "lecture"
+},
+{
+"id": "S11-19",
+"t0": 1660,
+"t1": 1670,
+"start": "27:40",
+"end": "27:50",
+"text": "The captions give 62.3 g/mol. Check — Its molar mass is about 62.03 g/mol. Using rounded atomic weights gives 2 + 12 + 48 = 62.",
+"kind": "lecture"
+},
+{
+"id": "S11-20",
+"t0": 1670,
+"t1": 1680,
+"start": "27:50",
+"end": "28:00",
+"text": "For both protons, divide by two. The captioned 31.15 follows from 62.3. Use about 31.01 g per equivalent from the tabulated value of 62.025 g/mol.",
+"kind": "lecture"
+},
+{
+"id": "S11-21",
+"t0": 1680,
+"t1": 1690,
+"start": "28:00",
+"end": "28:10",
+"text": "What are we going to use this for? Yusuf jokes that he’s covering it because it’s in the book.",
+"kind": "lecture"
+},
+{
+"id": "S11-22",
+"t0": 1690,
+"t1": 1695,
+"start": "28:10",
+"end": "28:15",
+"text": "He says he’s never been asked about this, but there’s one connection he wants everyone to take away.",
+"kind": "lecture"
+},
+{
+"id": "S11-23",
+"t0": 1695,
+"t1": 1700,
+"start": "28:15",
+"end": "28:20",
+"text": "Student request — Could you read the definition again? He trips over “moles” as he repeats it.",
+"kind": "lecture"
+},
+{
+"id": "S11-24",
+"t0": 1700,
+"t1": 1705,
+"start": "28:20",
+"end": "28:25",
+"text": "How much of the species you’re interested in can the starting substance provide? Study note — A species just means the particular atom, ion, electron or molecule you’re tracking.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S12",
+"seq": 12,
+"title": "From a stenographer to normality",
+"start": "28:25",
+"cues": [
+{
+"id": "S12-01",
+"t0": 1705,
+"t1": 1715,
+"start": "28:25",
+"end": "28:35",
+"text": "He wishes someone could type everything he says and put it straight onto a projector.",
+"kind": "lecture"
+},
+{
+"id": "S12-02",
+"t0": 1715,
+"t1": 1720,
+"start": "28:35",
+"end": "28:40",
+"text": "The word he’s looking for is stenographer, someone who records speech using shorthand.",
+"kind": "lecture"
+},
+{
+"id": "S12-03",
+"t0": 1720,
+"t1": 1725,
+"start": "28:40",
+"end": "28:45",
+"text": "Someone mentions the unusual keyboard. Yusuf says even demonstration videos haven’t made it click for him.",
+"kind": "lecture"
+},
+{
+"id": "S12-04",
+"t0": 1725,
+"t1": 1735,
+"start": "28:45",
+"end": "28:55",
+"text": "His imaginary combination involves B, Q and a Batman symbol.",
+"kind": "lecture"
+},
+{
+"id": "S12-05",
+"t0": 1735,
+"t1": 1740,
+"start": "28:55",
+"end": "29:00",
+"text": "Add a foot pedal and somehow out comes “hippopotamus.” Compared with that, how complicated can medicine be?",
+"kind": "lecture"
+},
+{
+"id": "S12-06",
+"t0": 1740,
+"t1": 1750,
+"start": "29:00",
+"end": "29:10",
+"text": "In the cartoon version of surgery, you just keep the blade away from the red thing next to the yellow thing.",
+"kind": "lecture"
+},
+{
+"id": "S12-07",
+"t0": 1750,
+"t1": 1755,
+"start": "29:10",
+"end": "29:15",
+"text": "In actual anatomy everything seems to have the same color.",
+"kind": "lecture"
+},
+{
+"id": "S12-08",
+"t0": 1755,
+"t1": 1765,
+"start": "29:15",
+"end": "29:25",
+"text": "Find the pink structure beside the other pink structure. Wrong pink one. Try again.",
+"kind": "lecture"
+},
+{
+"id": "S12-09",
+"t0": 1765,
+"t1": 1770,
+"start": "29:25",
+"end": "29:30",
+"text": "Even the thing that used to look red or yellow is pink now.",
+"kind": "lecture"
+},
+{
+"id": "S12-10",
+"t0": 1770,
+"t1": 1775,
+"start": "29:30",
+"end": "29:35",
+"text": "Congratulations, that one is the flexor digitorum superficialis. Now remember it for the exam.",
+"kind": "lecture"
+},
+{
+"id": "S12-11",
+"t0": 1775,
+"t1": 1785,
+"start": "29:35",
+"end": "29:45",
+"text": "A little exasperated riff on the things students put themselves through.",
+"kind": "lecture"
+},
+{
+"id": "S12-12",
+"t0": 1785,
+"t1": 1790,
+"start": "29:45",
+"end": "29:50",
+"text": "Back to the one concept he wants to stick.",
+"kind": "lecture"
+},
+{
+"id": "S12-13",
+"t0": 1790,
+"t1": 1800,
+"start": "29:50",
+"end": "30:00",
+"text": "A fake-out question about the time gets a laugh. The specific word after “time” is unclear.",
+"kind": "lecture"
+},
+{
+"id": "S12-14",
+"t0": 1800,
+"t1": 1805,
+"start": "30:00",
+"end": "30:05",
+"text": "He checks the current time with the room.",
+"kind": "lecture"
+},
+{
+"id": "S12-15",
+"t0": 1805,
+"t1": 1810,
+"start": "30:05",
+"end": "30:10",
+"text": "Only a throat-clearing cue here. No verified words.",
+"kind": "gap"
+}
+]
+},
+{
+"id": "S13",
+"seq": 13,
+"title": "Why 1 N can mean 1 M or 0.5 M",
+"start": "30:10",
+"cues": [
+{
+"id": "S13-01",
+"t0": 1810,
+"t1": 1815,
+"start": "30:10",
+"end": "30:15",
+"text": "Don’t worry if the next comparison takes a minute.",
+"kind": "lecture"
+},
+{
+"id": "S13-02",
+"t0": 1815,
+"t1": 1825,
+"start": "30:15",
+"end": "30:25",
+"text": "Meet normality. Yusuf jokes that he personally has very little of it.",
+"kind": "lecture"
+},
+{
+"id": "S13-03",
+"t0": 1825,
+"t1": 1835,
+"start": "30:25",
+"end": "30:35",
+"text": "1 N hydrochloric acid (HCl) corresponds to 1 M HCl for neutralization.",
+"kind": "lecture"
+},
+{
+"id": "S13-04",
+"t0": 1835,
+"t1": 1840,
+"start": "30:35",
+"end": "30:40",
+"text": "Wait, what’s an M? First compare a second acid.",
+"kind": "lecture"
+},
+{
+"id": "S13-05",
+"t0": 1840,
+"t1": 1845,
+"start": "30:40",
+"end": "30:45",
+"text": "1 N carbonic acid corresponds to 0.5 M H₂CO₃ if both acidic protons count. Why did the number change?",
+"kind": "lecture"
+},
+{
+"id": "S13-06",
+"t0": 1845,
+"t1": 1855,
+"start": "30:45",
+"end": "30:55",
+"text": "Pause for the capital M. It stands for molarity.",
+"kind": "lecture"
+},
+{
+"id": "S13-07",
+"t0": 1855,
+"t1": 1860,
+"start": "30:55",
+"end": "31:00",
+"text": "Start with how many moles of your dissolved substance, the solute, you have.",
+"kind": "lecture"
+},
+{
+"id": "S13-08",
+"t0": 1860,
+"t1": 1865,
+"start": "31:00",
+"end": "31:05",
+"text": "Divide by liters. The caption cuts off part of this definition. He specifies the final solution volume shortly.",
+"kind": "lecture"
+},
+{
+"id": "S13-09",
+"t0": 1865,
+"t1": 1875,
+"start": "31:05",
+"end": "31:15",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S13-10",
+"t0": 1875,
+"t1": 1880,
+"start": "31:15",
+"end": "31:20",
+"text": "Class example — The captions mention 10 L of water and a question about molarity. The starting amount is missing from the captions.",
+"kind": "lecture"
+},
+{
+"id": "S13-11",
+"t0": 1880,
+"t1": 1885,
+"start": "31:20",
+"end": "31:25",
+"text": "The answer given is 2 M. Reconstruction — If the final solution is 10 L, that answer requires 2 mol/L × 10 L = 20 mol of solute.",
+"kind": "lecture"
+},
+{
+"id": "S13-12",
+"t0": 1885,
+"t1": 1890,
+"start": "31:25",
+"end": "31:30",
+"text": "He connects this to concentrations reported for substances in the body.",
+"kind": "lecture"
+},
+{
+"id": "S13-13",
+"t0": 1890,
+"t1": 1895,
+"start": "31:30",
+"end": "31:35",
+"text": "Unit check — Micromolar and nanomolar mean 10⁻⁶ and 10⁻⁹ mol/L. Milliequivalents measure reactive capacity. To convert mEq/L to mmol/L, divide by the equivalents per mole for that reaction.",
+"kind": "correction"
+},
+{
+"id": "S13-14",
+"t0": 1895,
+"t1": 1905,
+"start": "31:35",
+"end": "31:45",
+"text": "Molarity = moles of solute / liters of final solution. Use the volume after mixing.",
+"kind": "lecture"
+},
+{
+"id": "S13-15",
+"t0": 1905,
+"t1": 1915,
+"start": "31:45",
+"end": "31:55",
+"text": "Why bring back equivalents? A molecule of carbonic acid can give up two protons.",
+"kind": "lecture"
+},
+{
+"id": "S13-16",
+"t0": 1915,
+"t1": 1920,
+"start": "31:55",
+"end": "32:00",
+"text": "Normality = equivalents per liter. One normal means one equivalent in each liter.",
+"kind": "lecture"
+},
+{
+"id": "S13-17",
+"t0": 1920,
+"t1": 1925,
+"start": "32:00",
+"end": "32:05",
+"text": "To get one equivalent per liter from an acid that can supply two per molecule, you need only half a mole per liter.",
+"kind": "lecture"
+},
+{
+"id": "S13-18",
+"t0": 1925,
+"t1": 1935,
+"start": "32:05",
+"end": "32:15",
+"text": "He briefly says hydrochloric and then returns to carbonic. For full neutralization, 0.5 mol/L × 2 eq/mol = 1 eq/L.",
+"kind": "lecture"
+},
+{
+"id": "S13-19",
+"t0": 1935,
+"t1": 1940,
+"start": "32:15",
+"end": "32:20",
+"text": "HCl supplies one proton per molecule. For this reaction, 1 M HCl = 1 N HCl.",
+"kind": "lecture"
+},
+{
+"id": "S13-20",
+"t0": 1940,
+"t1": 1945,
+"start": "32:20",
+"end": "32:25",
+"text": "MCAT clarification — Normality measures capacity for the specified reaction. A weak acid labeled 1 N needn’t contain 1 mol/L of free H⁺.",
+"kind": "lecture"
+},
+{
+"id": "S13-21",
+"t0": 1945,
+"t1": 1955,
+"start": "32:25",
+"end": "32:35",
+"text": "Another example. Yusuf starts at one normal, then changes the question to 2 N H₂SO₄.",
+"kind": "lecture"
+},
+{
+"id": "S13-22",
+"t0": 1955,
+"t1": 1965,
+"start": "32:35",
+"end": "32:45",
+"text": "Each mole can supply two moles of H⁺ in full neutralization. So 2 eq/L ÷ 2 eq/mol = 1 mol/L.",
+"kind": "lecture"
+},
+{
+"id": "S13-23",
+"t0": 1965,
+"t1": 1970,
+"start": "32:45",
+"end": "32:50",
+"text": "Student question — Does this only work for hydrogen?",
+"kind": "lecture"
+},
+{
+"id": "S13-24",
+"t0": 1970,
+"t1": 1975,
+"start": "32:50",
+"end": "32:55",
+"text": "No. Protons are common, but remember the electrons from magnesium, too.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S14",
+"seq": 14,
+"title": "Read the same formula at two scales",
+"start": "32:55",
+"cues": [
+{
+"id": "S14-01",
+"t0": 1975,
+"t1": 1985,
+"start": "32:55",
+"end": "33:05",
+"text": "Shift from acid concentrations to the little numbers in chemical formulas. Can they also tell you about moles?",
+"kind": "lecture"
+},
+{
+"id": "S14-02",
+"t0": 1985,
+"t1": 1995,
+"start": "33:05",
+"end": "33:15",
+"text": "Glucose is back. He warns that pretty soon the class will have to draw it every way imaginable.",
+"kind": "lecture"
+},
+{
+"id": "S14-03",
+"t0": 1995,
+"t1": 2000,
+"start": "33:15",
+"end": "33:20",
+"text": "A projection is a flat drawing that encodes 3D positions. The Fischer projection lays out the open chain. The Haworth projection shows a ring and which groups lie above or below it.",
+"kind": "lecture"
+},
+{
+"id": "S14-04",
+"t0": 2000,
+"t1": 2010,
+"start": "33:20",
+"end": "33:30",
+"text": "The captions invoke an aldol attack and a retro-aldol step for opening and closing the ring. Correction — For the common six-membered ring, the oxygen of the –OH on carbon 5 bonds to the aldehyde carbon (C1) at the end of the chain. This forms a hemiacetal. Opening reverses that step.",
+"kind": "correction"
+},
+{
+"id": "S14-05",
+"t0": 2010,
+"t1": 2020,
+"start": "33:30",
+"end": "33:40",
+"text": "Get even one hydrogen wrong and the imaginary chair from earlier makes a comeback.",
+"kind": "lecture"
+},
+{
+"id": "S14-06",
+"t0": 2020,
+"t1": 2030,
+"start": "33:40",
+"end": "33:50",
+"text": "Think you can quietly erase that hydrogen at home? He jokes he already saw you make the mistake in a dream.",
+"kind": "lecture"
+},
+{
+"id": "S14-07",
+"t0": 2030,
+"t1": 2035,
+"start": "33:50",
+"end": "33:55",
+"text": "He finishes teasing the class and returns to the formula.",
+"kind": "lecture"
+},
+{
+"id": "S14-08",
+"t0": 2035,
+"t1": 2045,
+"start": "33:55",
+"end": "34:05",
+"text": "There are two ways to read the exact same numbers.",
+"kind": "lecture"
+},
+{
+"id": "S14-09",
+"t0": 2045,
+"t1": 2050,
+"start": "34:05",
+"end": "34:10",
+"text": "The molecular view looks at one object. The molar view looks at a whole mole of them.",
+"kind": "lecture"
+},
+{
+"id": "S14-10",
+"t0": 2050,
+"t1": 2060,
+"start": "34:10",
+"end": "34:20",
+"text": "How did we move between those views? Scale the count and mass together using Avogadro’s number.",
+"kind": "lecture"
+},
+{
+"id": "S14-11",
+"t0": 2060,
+"t1": 2065,
+"start": "34:20",
+"end": "34:25",
+"text": "In the molecular view, what do those little numbers count?",
+"kind": "lecture"
+},
+{
+"id": "S14-12",
+"t0": 2065,
+"t1": 2075,
+"start": "34:25",
+"end": "34:35",
+"text": "Atoms in a molecule. One C₆H₁₂O₆ molecule contains 6 C, 12 H and 6 O atoms.",
+"kind": "lecture"
+},
+{
+"id": "S14-13",
+"t0": 2075,
+"t1": 2080,
+"start": "34:35",
+"end": "34:40",
+"text": "Switch to the molar view. Now give each count in moles.",
+"kind": "lecture"
+},
+{
+"id": "S14-14",
+"t0": 2080,
+"t1": 2090,
+"start": "34:40",
+"end": "34:50",
+"text": "Always finish the phrase. Moles of what?",
+"kind": "lecture"
+},
+{
+"id": "S14-15",
+"t0": 2090,
+"t1": 2095,
+"start": "34:50",
+"end": "34:55",
+"text": "Take one mole of glucose. The 6 on C means 6 mol of carbon atoms inside that sample.",
+"kind": "lecture"
+},
+{
+"id": "S14-16",
+"t0": 2095,
+"t1": 2105,
+"start": "34:55",
+"end": "35:05",
+"text": "Correction — The first captioned list gives six for hydrogen too. Read the 12 in H₁₂. It’s 12 mol H atoms and 6 mol O atoms. Yusuf gives the correct list shortly.",
+"kind": "correction"
+},
+{
+"id": "S14-17",
+"t0": 2105,
+"t1": 2115,
+"start": "35:05",
+"end": "35:15",
+"text": "These atoms are bonded together inside glucose. Study note — You don’t have separate containers of elemental carbon, hydrogen gas and oxygen gas.",
+"kind": "lecture"
+},
+{
+"id": "S14-18",
+"t0": 2115,
+"t1": 2120,
+"start": "35:15",
+"end": "35:20",
+"text": "He considers how to show the arrangement, then pauses.",
+"kind": "lecture"
+},
+{
+"id": "S14-19",
+"t0": 2120,
+"t1": 2125,
+"start": "35:20",
+"end": "35:25",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+}
+]
+},
+{
+"id": "S15",
+"seq": 15,
+"title": "Glucose rings and the anomeric carbon",
+"start": "35:25",
+"cues": [
+{
+"id": "S15-01",
+"t0": 2125,
+"t1": 2135,
+"start": "35:25",
+"end": "35:35",
+"text": "He returns to the arrangement of the atoms. The –OH group at one position on the glucose ring can point up or down. What’s the carbon at that position called?",
+"kind": "lecture"
+},
+{
+"id": "S15-02",
+"t0": 2135,
+"t1": 2140,
+"start": "35:35",
+"end": "35:40",
+"text": "Class answer — The anomeric carbon. Yusuf asks why that name makes sense.",
+"kind": "lecture"
+},
+{
+"id": "S15-03",
+"t0": 2140,
+"t1": 2145,
+"start": "35:40",
+"end": "35:45",
+"text": "He wants the connection between the name of the carbon and the two versions of the sugar.",
+"kind": "lecture"
+},
+{
+"id": "S15-04",
+"t0": 2145,
+"t1": 2155,
+"start": "35:45",
+"end": "35:55",
+"text": "The α and β anomers differ at that very carbon. Compare the direction of its –OH with that of the group containing carbon 6.",
+"kind": "lecture"
+},
+{
+"id": "S15-05",
+"t0": 2155,
+"t1": 2160,
+"start": "35:55",
+"end": "36:00",
+"text": "Study note — In the usual D-glucose ring drawing, C1–OH opposite the CH₂OH group means α (trans). Same side means β (cis).",
+"kind": "lecture"
+},
+{
+"id": "S15-06",
+"t0": 2160,
+"t1": 2165,
+"start": "36:00",
+"end": "36:05",
+"text": "What’s the functional group? Focus on the carbon with two oxygen neighbors. One oxygen also connects to another carbon.",
+"kind": "lecture"
+},
+{
+"id": "S15-07",
+"t0": 2165,
+"t1": 2175,
+"start": "36:05",
+"end": "36:15",
+"text": "That arrangement includes the hemiacetal group. Study note — A functional group is a recognizable arrangement of atoms with characteristic chemistry.",
+"kind": "lecture"
+},
+{
+"id": "S15-08",
+"t0": 2175,
+"t1": 2185,
+"start": "36:15",
+"end": "36:25",
+"text": "Yusuf mentions a hydrogen while reconsidering which part to point to. Check — A hydrogen on that carbon alone won’t settle it. Look for –OH and –OR on the same carbon. R stands for a carbon-containing group. An acetal has two –OR groups instead.",
+"kind": "lecture"
+},
+{
+"id": "S15-09",
+"t0": 2185,
+"t1": 2195,
+"start": "36:25",
+"end": "36:35",
+"text": "He leaves the longer comparison for a later class. The hemiacetal matters because it explains how glucose forms a ring.",
+"kind": "lecture"
+},
+{
+"id": "S15-10",
+"t0": 2195,
+"t1": 2200,
+"start": "36:35",
+"end": "36:40",
+"text": "His drawing stands in for the glucose molecules in the sample. Clarification — Glucose in water interconverts between ring forms through a small amount of open-chain glucose.",
+"kind": "lecture"
+},
+{
+"id": "S15-11",
+"t0": 2200,
+"t1": 2210,
+"start": "36:40",
+"end": "36:50",
+"text": "Missing hydrogens? Supply enough for each neutral carbon to have four bonds. He rethinks how much to leave implicit.",
+"kind": "lecture"
+},
+{
+"id": "S15-12",
+"t0": 2210,
+"t1": 2220,
+"start": "36:50",
+"end": "37:00",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S15-13",
+"t0": 2220,
+"t1": 2230,
+"start": "37:00",
+"end": "37:10",
+"text": "Return to one complete glucose molecule. Now take Avogadro’s number of copies of that entire unit.",
+"kind": "lecture"
+},
+{
+"id": "S15-14",
+"t0": 2230,
+"t1": 2235,
+"start": "37:10",
+"end": "37:15",
+"text": "Each atom count has to scale up with the number of molecules.",
+"kind": "lecture"
+},
+{
+"id": "S15-15",
+"t0": 2235,
+"t1": 2245,
+"start": "37:15",
+"end": "37:25",
+"text": "Corrected count in the lecture — 6 mol C atoms, 12 mol H atoms, 6 mol O atoms.",
+"kind": "lecture"
+},
+{
+"id": "S15-16",
+"t0": 2245,
+"t1": 2250,
+"start": "37:25",
+"end": "37:30",
+"text": "Together, arranged as glucose, that’s 1 mol of glucose molecules. What unit do we use for a single molecule’s mass?",
+"kind": "lecture"
+},
+{
+"id": "S15-17",
+"t0": 2250,
+"t1": 2255,
+"start": "37:30",
+"end": "37:35",
+"text": "u, or amu. What happens when you scale the sample up?",
+"kind": "lecture"
+},
+{
+"id": "S15-18",
+"t0": 2255,
+"t1": 2265,
+"start": "37:35",
+"end": "37:45",
+"text": "Class answer — Grams. Those are the units you can read on a lab balance.",
+"kind": "lecture"
+},
+{
+"id": "S15-19",
+"t0": 2265,
+"t1": 2275,
+"start": "37:45",
+"end": "37:55",
+"text": "Now that the counts make sense, how much can you learn just by looking at a formula?",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S16",
+"seq": 16,
+"title": "Three ways to describe glucose",
+"start": "37:55",
+"cues": [
+{
+"id": "S16-01",
+"t0": 2275,
+"t1": 2280,
+"start": "37:55",
+"end": "38:00",
+"text": "A structural formula is specific about the connections between atoms.",
+"kind": "lecture"
+},
+{
+"id": "S16-02",
+"t0": 2280,
+"t1": 2290,
+"start": "38:00",
+"end": "38:10",
+"text": "Correction — Yusuf associates that description with C₆H₁₂O₆. The letters and subscripts alone are the molecular formula. They give counts. You need the bonds to see the structure.",
+"kind": "correction"
+},
+{
+"id": "S16-03",
+"t0": 2290,
+"t1": 2295,
+"start": "38:10",
+"end": "38:15",
+"text": "Another way of describing the same compound is its empirical formula.",
+"kind": "lecture"
+},
+{
+"id": "S16-04",
+"t0": 2295,
+"t1": 2305,
+"start": "38:15",
+"end": "38:25",
+"text": "This one asks for the simplest whole-number ratio.",
+"kind": "lecture"
+},
+{
+"id": "S16-05",
+"t0": 2305,
+"t1": 2310,
+"start": "38:25",
+"end": "38:30",
+"text": "What’s the largest number that divides 6, 12 and 6 evenly? Six. That’s their greatest common factor.",
+"kind": "lecture"
+},
+{
+"id": "S16-06",
+"t0": 2310,
+"t1": 2315,
+"start": "38:30",
+"end": "38:35",
+"text": "Divide all three counts by six. 6∶12∶6 becomes 1∶2∶1.",
+"kind": "lecture"
+},
+{
+"id": "S16-07",
+"t0": 2315,
+"t1": 2320,
+"start": "38:35",
+"end": "38:40",
+"text": "Drop the unwritten ones and you get CH₂O.",
+"kind": "lecture"
+},
+{
+"id": "S16-08",
+"t0": 2320,
+"t1": 2325,
+"start": "38:40",
+"end": "38:45",
+"text": "What does that say? There are two H atoms for every one C and one O.",
+"kind": "lecture"
+},
+{
+"id": "S16-09",
+"t0": 2325,
+"t1": 2335,
+"start": "38:45",
+"end": "38:55",
+"text": "Yusuf connects that ratio to planning how much material to use when making a compound.",
+"kind": "lecture"
+},
+{
+"id": "S16-10",
+"t0": 2335,
+"t1": 2340,
+"start": "38:55",
+"end": "39:00",
+"text": "MCAT clarification — An empirical formula gives the product’s composition. You also need a balanced reaction to know how much of each starting chemical to use.",
+"kind": "lecture"
+},
+{
+"id": "S16-11",
+"t0": 2340,
+"t1": 2345,
+"start": "39:00",
+"end": "39:05",
+"text": "He mentions naming as another place ratios show up. What kind of compound is glucose?",
+"kind": "lecture"
+},
+{
+"id": "S16-12",
+"t0": 2345,
+"t1": 2355,
+"start": "39:05",
+"end": "39:15",
+"text": "Class answer — A carbohydrate.",
+"kind": "lecture"
+},
+{
+"id": "S16-13",
+"t0": 2355,
+"t1": 2360,
+"start": "39:15",
+"end": "39:20",
+"text": "Break the word apart. Carbo suggests carbon.",
+"kind": "lecture"
+},
+{
+"id": "S16-14",
+"t0": 2360,
+"t1": 2365,
+"start": "39:20",
+"end": "39:25",
+"text": "Hydrate brings water to mind.",
+"kind": "lecture"
+},
+{
+"id": "S16-15",
+"t0": 2365,
+"t1": 2370,
+"start": "39:25",
+"end": "39:30",
+"text": "Read CH₂O as C alongside H₂O. That ratio helps explain the historical “hydrate of carbon” name.",
+"kind": "lecture"
+},
+{
+"id": "S16-16",
+"t0": 2370,
+"t1": 2380,
+"start": "39:30",
+"end": "39:40",
+"text": "Watch the mnemonic — His riff about hydrating carbon is wordplay. Adding water to carbon doesn’t make glucose.",
+"kind": "lecture"
+},
+{
+"id": "S16-17",
+"t0": 2380,
+"t1": 2390,
+"start": "39:40",
+"end": "39:50",
+"text": "He enjoys how neatly the name fits and checks where someone has gone.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S17",
+"seq": 17,
+"title": "A parent joke, then the percentage of glucose that’s carbon",
+"start": "39:50",
+"cues": [
+{
+"id": "S17-01",
+"t0": 2390,
+"t1": 2395,
+"start": "39:50",
+"end": "39:55",
+"text": "The reply about the absent person is unclear. He teases that attending class must be great for everyone’s mental health.",
+"kind": "lecture"
+},
+{
+"id": "S17-02",
+"t0": 2395,
+"t1": 2405,
+"start": "39:55",
+"end": "40:05",
+"text": "He imagines studying to make your parents proud and avoid getting an earful.",
+"kind": "lecture"
+},
+{
+"id": "S17-03",
+"t0": 2405,
+"t1": 2410,
+"start": "40:05",
+"end": "40:10",
+"text": "Cue the disappointed-parent routine about studying six months and getting that result.",
+"kind": "lecture"
+},
+{
+"id": "S17-04",
+"t0": 2410,
+"t1": 2420,
+"start": "40:10",
+"end": "40:20",
+"text": "Another familiar line comes up. One day your parent will be gone, and then you’ll appreciate them. Who has heard that one?",
+"kind": "lecture"
+},
+{
+"id": "S17-05",
+"t0": 2420,
+"t1": 2425,
+"start": "40:20",
+"end": "40:25",
+"text": "His mother likes that line. The captions don’t capture the whole imitation.",
+"kind": "lecture"
+},
+{
+"id": "S17-06",
+"t0": 2425,
+"t1": 2430,
+"start": "40:25",
+"end": "40:30",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S17-07",
+"t0": 2430,
+"t1": 2435,
+"start": "40:30",
+"end": "40:35",
+"text": "He gives the meaning again. Someday, when she’s gone, it will all make sense.",
+"kind": "lecture"
+},
+{
+"id": "S17-08",
+"t0": 2435,
+"t1": 2440,
+"start": "40:35",
+"end": "40:40",
+"text": "His grand response to all this drama? Fine, Mom, he’ll pick his pillow up off the floor. The room laughs.",
+"kind": "lecture"
+},
+{
+"id": "S17-09",
+"t0": 2440,
+"t1": 2445,
+"start": "40:40",
+"end": "40:45",
+"text": "He says he loves his mom and has fun with her.",
+"kind": "lecture"
+},
+{
+"id": "S17-10",
+"t0": 2445,
+"t1": 2450,
+"start": "40:45",
+"end": "40:50",
+"text": "A short exchange and more laughter before the math resumes.",
+"kind": "lecture"
+},
+{
+"id": "S17-11",
+"t0": 2450,
+"t1": 2460,
+"start": "40:50",
+"end": "41:00",
+"text": "Percent composition asks a more specific question than counting atoms.",
+"kind": "lecture"
+},
+{
+"id": "S17-12",
+"t0": 2460,
+"t1": 2470,
+"start": "41:00",
+"end": "41:10",
+"text": "Pull up those earlier numbers. Carbon contributed 6 × 12.",
+"kind": "lecture"
+},
+{
+"id": "S17-13",
+"t0": 2470,
+"t1": 2475,
+"start": "41:10",
+"end": "41:15",
+"text": "That gives 72 from carbon, 12 from hydrogen and 96 from oxygen.",
+"kind": "lecture"
+},
+{
+"id": "S17-14",
+"t0": 2475,
+"t1": 2480,
+"start": "41:15",
+"end": "41:20",
+"text": "Each contribution came from how many atoms × how much each weighs.",
+"kind": "lecture"
+},
+{
+"id": "S17-15",
+"t0": 2480,
+"t1": 2485,
+"start": "41:20",
+"end": "41:25",
+"text": "The entire glucose molecule comes to about 180 u.",
+"kind": "lecture"
+},
+{
+"id": "S17-16",
+"t0": 2485,
+"t1": 2490,
+"start": "41:25",
+"end": "41:30",
+"text": "How much of that mass comes from just the carbons?",
+"kind": "lecture"
+},
+{
+"id": "S17-17",
+"t0": 2490,
+"t1": 2495,
+"start": "41:30",
+"end": "41:35",
+"text": "Take the carbon part over the total, 72/180.",
+"kind": "lecture"
+},
+{
+"id": "S17-18",
+"t0": 2495,
+"t1": 2500,
+"start": "41:35",
+"end": "41:40",
+"text": "Multiply the fraction by 100 to express it as a percentage.",
+"kind": "lecture"
+},
+{
+"id": "S17-19",
+"t0": 2500,
+"t1": 2505,
+"start": "41:40",
+"end": "41:45",
+"text": "Your turn — What’s (72/180) × 100% without a calculator?",
+"kind": "lecture"
+},
+{
+"id": "S17-20",
+"t0": 2505,
+"t1": 2510,
+"start": "41:45",
+"end": "41:50",
+"text": "First, what can divide both the numerator and denominator?",
+"kind": "lecture"
+},
+{
+"id": "S17-21",
+"t0": 2510,
+"t1": 2515,
+"start": "41:50",
+"end": "41:55",
+"text": "The class offers 6. 72 ÷ 6 = 12, and 180 ÷ 6 = 30.",
+"kind": "lecture"
+},
+{
+"id": "S17-22",
+"t0": 2515,
+"t1": 2520,
+"start": "41:55",
+"end": "42:00",
+"text": "Divide 12 and 30 by 3. Now it’s 4/10.",
+"kind": "lecture"
+},
+{
+"id": "S17-23",
+"t0": 2520,
+"t1": 2525,
+"start": "42:00",
+"end": "42:05",
+"text": "So carbon makes up 40% of glucose by mass using the rounded values.",
+"kind": "lecture"
+},
+{
+"id": "S17-24",
+"t0": 2525,
+"t1": 2535,
+"start": "42:05",
+"end": "42:15",
+"text": "Check the decimal. 0.4 × 100% = 40%.",
+"kind": "lecture"
+},
+{
+"id": "S17-25",
+"t0": 2535,
+"t1": 2540,
+"start": "42:15",
+"end": "42:20",
+"text": "He checks that everyone followed the calculation.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S18",
+"seq": 18,
+"title": "Recognizing a fact versus being able to use it",
+"start": "42:20",
+"cues": [
+{
+"id": "S18-01",
+"t0": 2540,
+"t1": 2550,
+"start": "42:20",
+"end": "42:30",
+"text": "Is anyone learning new chemistry here? Or is this stuff you already knew?",
+"kind": "lecture"
+},
+{
+"id": "S18-02",
+"t0": 2550,
+"t1": 2555,
+"start": "42:30",
+"end": "42:35",
+"text": "The response sounds mixed. Familiar information can click when it’s put together differently.",
+"kind": "lecture"
+},
+{
+"id": "S18-03",
+"t0": 2555,
+"t1": 2560,
+"start": "42:35",
+"end": "42:40",
+"text": "This is part of why he wants to teach the basic sciences again.",
+"kind": "lecture"
+},
+{
+"id": "S18-04",
+"t0": 2560,
+"t1": 2565,
+"start": "42:40",
+"end": "42:45",
+"text": "You might have seen each fact by itself without ever seeing the pieces in the same place.",
+"kind": "lecture"
+},
+{
+"id": "S18-05",
+"t0": 2565,
+"t1": 2575,
+"start": "42:45",
+"end": "42:55",
+"text": "Even if they were together, the order may never have shown you how one idea leads to the next.",
+"kind": "lecture"
+},
+{
+"id": "S18-06",
+"t0": 2575,
+"t1": 2580,
+"start": "42:55",
+"end": "43:00",
+"text": "It’s easy to fly through a general chemistry or biology book because the material looks familiar.",
+"kind": "lecture"
+},
+{
+"id": "S18-07",
+"t0": 2580,
+"t1": 2585,
+"start": "43:00",
+"end": "43:05",
+"text": "What happens when somebody makes you explain it on the spot?",
+"kind": "lecture"
+},
+{
+"id": "S18-08",
+"t0": 2585,
+"t1": 2595,
+"start": "43:05",
+"end": "43:15",
+"text": "He wants to avoid the SpongeBob brain-on-fire scene where everyone’s scrambling because they threw away the name they now need.",
+"kind": "lecture"
+},
+{
+"id": "S18-09",
+"t0": 2595,
+"t1": 2605,
+"start": "43:15",
+"end": "43:25",
+"text": "Transition — Time to classify chemical reactions.",
+"kind": "lecture"
+},
+{
+"id": "S18-10",
+"t0": 2605,
+"t1": 2610,
+"start": "43:25",
+"end": "43:30",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S18-11",
+"t0": 2610,
+"t1": 2615,
+"start": "43:30",
+"end": "43:35",
+"text": "Yusuf initially puts combustion first.",
+"kind": "lecture"
+},
+{
+"id": "S18-12",
+"t0": 2615,
+"t1": 2620,
+"start": "43:35",
+"end": "43:40",
+"text": "Start with something that can serve as fuel.",
+"kind": "lecture"
+},
+{
+"id": "S18-13",
+"t0": 2620,
+"t1": 2625,
+"start": "43:40",
+"end": "43:45",
+"text": "Burn it in oxygen.",
+"kind": "lecture"
+},
+{
+"id": "S18-14",
+"t0": 2625,
+"t1": 2630,
+"start": "43:45",
+"end": "43:50",
+"text": "On second thought, he decides to save his favorite example for later.",
+"kind": "lecture"
+},
+{
+"id": "S18-15",
+"t0": 2630,
+"t1": 2635,
+"start": "43:50",
+"end": "43:55",
+"text": "Start instead with combination, also called synthesis.",
+"kind": "lecture"
+},
+{
+"id": "S18-16",
+"t0": 2635,
+"t1": 2640,
+"start": "43:55",
+"end": "44:00",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+}
+]
+},
+{
+"id": "S19",
+"seq": 19,
+"title": "Combination and decomposition · changing the numbers in front",
+"start": "44:00",
+"cues": [
+{
+"id": "S19-01",
+"t0": 2640,
+"t1": 2650,
+"start": "44:00",
+"end": "44:10",
+"text": "In a combination reaction, two or more reactants (starting substances) give you one product (a new substance).",
+"kind": "lecture"
+},
+{
+"id": "S19-02",
+"t0": 2650,
+"t1": 2655,
+"start": "44:10",
+"end": "44:15",
+"text": "Who wants to balance this equation? The initial board equation isn’t read out in full.",
+"kind": "lecture"
+},
+{
+"id": "S19-03",
+"t0": 2655,
+"t1": 2660,
+"start": "44:15",
+"end": "44:20",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S19-04",
+"t0": 2660,
+"t1": 2670,
+"start": "44:20",
+"end": "44:30",
+"text": "He spots someone smiling and invites them to do it.",
+"kind": "lecture"
+},
+{
+"id": "S19-05",
+"t0": 2670,
+"t1": 2675,
+"start": "44:30",
+"end": "44:35",
+"text": "His trick is to look for odd numbers. No small number after an element symbol? Its subscript is understood to be one.",
+"kind": "lecture"
+},
+{
+"id": "S19-06",
+"t0": 2675,
+"t1": 2680,
+"start": "44:35",
+"end": "44:40",
+"text": "Look at which count is odd on one side and even on the other.",
+"kind": "lecture"
+},
+{
+"id": "S19-07",
+"t0": 2680,
+"t1": 2685,
+"start": "44:40",
+"end": "44:45",
+"text": "He likes to start by making an odd count even. Study note — Change a coefficient, the number in front of a formula. Changing a subscript would change the substance.",
+"kind": "lecture"
+},
+{
+"id": "S19-08",
+"t0": 2685,
+"t1": 2690,
+"start": "44:45",
+"end": "44:50",
+"text": "With two waters you have four H atoms and two O atoms on the product side. The oxygen count already matches.",
+"kind": "lecture"
+},
+{
+"id": "S19-09",
+"t0": 2690,
+"t1": 2695,
+"start": "44:50",
+"end": "44:55",
+"text": "One H₂ supplies only two H atoms. Put a 2 in front to double that to four.",
+"kind": "lecture"
+},
+{
+"id": "S19-10",
+"t0": 2695,
+"t1": 2700,
+"start": "44:55",
+"end": "45:00",
+"text": "Reconstruction from the counts — 2H₂ + O₂ → 2H₂O. The two reactant gases form one kind of product.",
+"kind": "lecture"
+},
+{
+"id": "S19-11",
+"t0": 2700,
+"t1": 2710,
+"start": "45:00",
+"end": "45:10",
+"text": "He mentions high pressure and ignition in describing that gas reaction.",
+"kind": "lecture"
+},
+{
+"id": "S19-12",
+"t0": 2710,
+"t1": 2715,
+"start": "45:10",
+"end": "45:15",
+"text": "Decomposition goes in the opposite direction.",
+"kind": "lecture"
+},
+{
+"id": "S19-13",
+"t0": 2715,
+"t1": 2725,
+"start": "45:15",
+"end": "45:25",
+"text": "One starting substance gives multiple products. Study note — In symbols, AB → A + B. The specific board example isn’t identifiable from speech.",
+"kind": "lecture"
+},
+{
+"id": "S19-14",
+"t0": 2725,
+"t1": 2730,
+"start": "45:25",
+"end": "45:30",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S19-15",
+"t0": 2730,
+"t1": 2735,
+"start": "45:30",
+"end": "45:35",
+"text": "He catches himself almost leaving an equation unbalanced right after explaining how to balance one.",
+"kind": "lecture"
+},
+{
+"id": "S19-16",
+"t0": 2735,
+"t1": 2745,
+"start": "45:35",
+"end": "45:45",
+"text": "His joking rule is to give somebody about a decade of experience before trusting their confidence.",
+"kind": "lecture"
+},
+{
+"id": "S19-17",
+"t0": 2745,
+"t1": 2755,
+"start": "45:45",
+"end": "45:55",
+"text": "Imagine a lawyer of about 26 telling you they know exactly what they’re doing.",
+"kind": "lecture"
+},
+{
+"id": "S19-18",
+"t0": 2755,
+"t1": 2765,
+"start": "45:55",
+"end": "46:05",
+"text": "They’ve handled all of one case. The room laughs, and he pleads with the lawyers not to sue him.",
+"kind": "lecture"
+},
+{
+"id": "S19-19",
+"t0": 2765,
+"t1": 2770,
+"start": "46:05",
+"end": "46:10",
+"text": "A brief amused reaction, then a pause.",
+"kind": "lecture"
+},
+{
+"id": "S19-20",
+"t0": 2770,
+"t1": 2780,
+"start": "46:10",
+"end": "46:20",
+"text": "That wraps up combination and decomposition. Now he gets to the combustion reaction he wanted to start with.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S20",
+"seq": 20,
+"title": "Combustion, cellular respiration and ATP",
+"start": "46:20",
+"cues": [
+{
+"id": "S20-01",
+"t0": 2780,
+"t1": 2785,
+"start": "46:20",
+"end": "46:25",
+"text": "He likes combustion because the pieces make intuitive sense.",
+"kind": "lecture"
+},
+{
+"id": "S20-02",
+"t0": 2785,
+"t1": 2790,
+"start": "46:25",
+"end": "46:30",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S20-03",
+"t0": 2790,
+"t1": 2795,
+"start": "46:30",
+"end": "46:35",
+"text": "He’s setting up a connection to biology. First choose a fuel, such as a hydrocarbon.",
+"kind": "lecture"
+},
+{
+"id": "S20-04",
+"t0": 2795,
+"t1": 2800,
+"start": "46:35",
+"end": "46:40",
+"text": "Watch the similar names. Hydrocarbons contain carbon and hydrogen. Glucose, a carbohydrate, contains oxygen too.",
+"kind": "lecture"
+},
+{
+"id": "S20-05",
+"t0": 2800,
+"t1": 2805,
+"start": "46:40",
+"end": "46:45",
+"text": "Supply oxygen. It acts as the oxidizing agent, the substance that accepts electrons as the fuel is oxidized.",
+"kind": "lecture"
+},
+{
+"id": "S20-06",
+"t0": 2805,
+"t1": 2810,
+"start": "46:45",
+"end": "46:50",
+"text": "With enough O₂, complete combustion of a hydrocarbon gives CO₂ and H₂O. Can someone balance the example?",
+"kind": "lecture"
+},
+{
+"id": "S20-07",
+"t0": 2810,
+"t1": 2815,
+"start": "46:50",
+"end": "46:55",
+"text": "Try his odd-number trick. A coefficient changes, but the captions don’t identify where.",
+"kind": "lecture"
+},
+{
+"id": "S20-08",
+"t0": 2815,
+"t1": 2820,
+"start": "46:55",
+"end": "47:00",
+"text": "He initially counts a pair of oxygens as accounted for, then stops to check.",
+"kind": "lecture"
+},
+{
+"id": "S20-09",
+"t0": 2820,
+"t1": 2830,
+"start": "47:00",
+"end": "47:10",
+"text": "A quick backtrack. Wait a second and count again.",
+"kind": "lecture"
+},
+{
+"id": "S20-10",
+"t0": 2830,
+"t1": 2835,
+"start": "47:10",
+"end": "47:15",
+"text": "Carbon matches. The hydrogen count is now four, consistent with two water molecules.",
+"kind": "lecture"
+},
+{
+"id": "S20-11",
+"t0": 2835,
+"t1": 2840,
+"start": "47:15",
+"end": "47:20",
+"text": "Count the oxygens on the product side. Two in CO₂ plus two across the waters gives four.",
+"kind": "lecture"
+},
+{
+"id": "S20-12",
+"t0": 2840,
+"t1": 2845,
+"start": "47:20",
+"end": "47:25",
+"text": "Each O₂ supplies two. You need 2 O₂. Reconstruction consistent with his counts — CH₄ + 2O₂ → CO₂ + 2H₂O. The fuel name isn’t spoken here.",
+"kind": "lecture"
+},
+{
+"id": "S20-13",
+"t0": 2845,
+"t1": 2855,
+"start": "47:25",
+"end": "47:35",
+"text": "Question — We took fuel, used oxygen and oxidized the fuel. Which two products came out?",
+"kind": "lecture"
+},
+{
+"id": "S20-14",
+"t0": 2855,
+"t1": 2860,
+"start": "47:35",
+"end": "47:40",
+"text": "Now replace the burner with a cell in your body.",
+"kind": "lecture"
+},
+{
+"id": "S20-15",
+"t0": 2860,
+"t1": 2865,
+"start": "47:40",
+"end": "47:45",
+"text": "The cell also takes in fuel and oxidizes it. What comes out?",
+"kind": "lecture"
+},
+{
+"id": "S20-16",
+"t0": 2865,
+"t1": 2870,
+"start": "47:45",
+"end": "47:50",
+"text": "Answer from the comparison — CO₂ and H₂O for complete aerobic glucose oxidation. A separate class reply isn’t clear.",
+"kind": "lecture"
+},
+{
+"id": "S20-17",
+"t0": 2870,
+"t1": 2875,
+"start": "47:50",
+"end": "47:55",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S20-18",
+"t0": 2875,
+"t1": 2885,
+"start": "47:55",
+"end": "48:05",
+"text": "He starts to call this basic combustion, then picks a better word for the cell’s version. It’s highly structured.",
+"kind": "lecture"
+},
+{
+"id": "S20-19",
+"t0": 2885,
+"t1": 2895,
+"start": "48:05",
+"end": "48:15",
+"text": "Cells split the job into many controlled steps. The overall chemistry resembles burning fuel, even though it happens gradually.",
+"kind": "lecture"
+},
+{
+"id": "S20-20",
+"t0": 2895,
+"t1": 2905,
+"start": "48:15",
+"end": "48:25",
+"text": "What else comes off when you burn fuel? Heat.",
+"kind": "lecture"
+},
+{
+"id": "S20-21",
+"t0": 2905,
+"t1": 2910,
+"start": "48:25",
+"end": "48:30",
+"text": "A cell can capture some of the available energy to make ATP (adenosine triphosphate), a molecule it can use to power other work.",
+"kind": "lecture"
+},
+{
+"id": "S20-22",
+"t0": 2910,
+"t1": 2920,
+"start": "48:30",
+"end": "48:40",
+"text": "He describes that as packing energy into one bond. MCAT correction — It costs energy to break a bond. The full reaction ATP + water → ADP + inorganic phosphate releases free energy because the products are more stable overall.",
+"kind": "correction"
+},
+{
+"id": "S20-23",
+"t0": 2920,
+"t1": 2925,
+"start": "48:40",
+"end": "48:45",
+"text": "Study note — Follow the energy from fuel oxidation → ATP production → cellular work. Some energy also leaves as heat.",
+"kind": "lecture"
+},
+{
+"id": "S20-24",
+"t0": 2925,
+"t1": 2930,
+"start": "48:45",
+"end": "48:50",
+"text": "He checks understanding and moves on to replacement reactions.",
+"kind": "lecture"
+},
+{
+"id": "S20-25",
+"t0": 2930,
+"t1": 2945,
+"start": "48:50",
+"end": "49:05",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+}
+]
+},
+{
+"id": "S21",
+"seq": 21,
+"title": "Replacement reactions as a dance",
+"start": "49:05",
+"cues": [
+{
+"id": "S21-01",
+"t0": 2945,
+"t1": 2950,
+"start": "49:05",
+"end": "49:10",
+"text": "Picture a dance. Who starts alone, and who changes partners?",
+"kind": "lecture"
+},
+{
+"id": "S21-02",
+"t0": 2950,
+"t1": 2955,
+"start": "49:10",
+"end": "49:15",
+"text": "He starts with copper and says silver chloride.",
+"kind": "lecture"
+},
+{
+"id": "S21-03",
+"t0": 2955,
+"t1": 2960,
+"start": "49:15",
+"end": "49:20",
+"text": "Self-correction — Silver nitrate, AgNO₃. Keep the nitrate with the silver at the start.",
+"kind": "correction"
+},
+{
+"id": "S21-04",
+"t0": 2960,
+"t1": 2965,
+"start": "49:20",
+"end": "49:25",
+"text": "Reconstruction — Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag. Copper takes silver’s place. The caption says only “that” for the result.",
+"kind": "lecture"
+},
+{
+"id": "S21-05",
+"t0": 2965,
+"t1": 2970,
+"start": "49:25",
+"end": "49:30",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S21-06",
+"t0": 2970,
+"t1": 2975,
+"start": "49:30",
+"end": "49:35",
+"text": "He approves the answer and turns to a second example.",
+"kind": "lecture"
+},
+{
+"id": "S21-07",
+"t0": 2975,
+"t1": 2980,
+"start": "49:35",
+"end": "49:40",
+"text": "The named starting substance is calcium chloride, CaCl₂.",
+"kind": "lecture"
+},
+{
+"id": "S21-08",
+"t0": 2980,
+"t1": 2985,
+"start": "49:40",
+"end": "49:45",
+"text": "He refers to the other reactant without naming it.",
+"kind": "lecture"
+},
+{
+"id": "S21-09",
+"t0": 2985,
+"t1": 2990,
+"start": "49:45",
+"end": "49:50",
+"text": "The products are also left to the board. The exact equation can’t be verified from the text.",
+"kind": "lecture"
+},
+{
+"id": "S21-10",
+"t0": 2990,
+"t1": 2995,
+"start": "49:50",
+"end": "49:55",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S21-11",
+"t0": 2995,
+"t1": 3005,
+"start": "49:55",
+"end": "50:05",
+"text": "Why turn around to check when he could have written it himself? He blames kids and their iPads.",
+"kind": "lecture"
+},
+{
+"id": "S21-12",
+"t0": 3005,
+"t1": 3010,
+"start": "50:05",
+"end": "50:10",
+"text": "First dance, single replacement. One unpaired element takes someone else’s place. Second dance, double replacement. Two pairs trade partners.",
+"kind": "lecture"
+},
+{
+"id": "S21-13",
+"t0": 3010,
+"t1": 3015,
+"start": "50:10",
+"end": "50:15",
+"text": "Pattern clarified — A + BC → AC + B. The caption drops part of the first pair. A steps in, B comes out alone.",
+"kind": "lecture"
+},
+{
+"id": "S21-14",
+"t0": 3015,
+"t1": 3025,
+"start": "50:15",
+"end": "50:25",
+"text": "AD + BC → AC + BD. Start with two pairs and finish with two new pairs. Study note — Use ion charges to get the real subscripts.",
+"kind": "lecture"
+},
+{
+"id": "S21-15",
+"t0": 3025,
+"t1": 3035,
+"start": "50:25",
+"end": "50:35",
+"text": "Seeing BD prompts a shout-out to Bangladesh. He waits for the joke to land.",
+"kind": "lecture"
+},
+{
+"id": "S21-16",
+"t0": 3035,
+"t1": 3045,
+"start": "50:35",
+"end": "50:45",
+"text": "In New York, people keep asking whether he’s from BD. He tries to keep a straight face.",
+"kind": "lecture"
+},
+{
+"id": "S21-17",
+"t0": 3045,
+"t1": 3050,
+"start": "50:45",
+"end": "50:50",
+"text": "Why couldn’t they just say Bangladesh?",
+"kind": "lecture"
+},
+{
+"id": "S21-18",
+"t0": 3050,
+"t1": 3055,
+"start": "50:50",
+"end": "50:55",
+"text": "Did the fraction of a second saved by abbreviating it save their life? Are they running out of oxygen?",
+"kind": "lecture"
+},
+{
+"id": "S21-19",
+"t0": 3055,
+"t1": 3065,
+"start": "50:55",
+"end": "51:05",
+"text": "Suddenly that becomes a real poll. Is everyone in this room okay?",
+"kind": "lecture"
+},
+{
+"id": "S21-20",
+"t0": 3065,
+"t1": 3075,
+"start": "51:05",
+"end": "51:15",
+"text": "He reports about two hands up out of roughly twenty people.",
+"kind": "lecture"
+},
+{
+"id": "S21-21",
+"t0": 3075,
+"t1": 3085,
+"start": "51:15",
+"end": "51:25",
+"text": "First he says the class needs help, then decides they all need some sleep.",
+"kind": "lecture"
+},
+{
+"id": "S21-22",
+"t0": 3085,
+"t1": 3090,
+"start": "51:25",
+"end": "51:30",
+"text": "One more check that the partner exchanges made sense.",
+"kind": "lecture"
+},
+{
+"id": "S21-23",
+"t0": 3090,
+"t1": 3095,
+"start": "51:30",
+"end": "51:35",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+}
+]
+},
+{
+"id": "S22",
+"seq": 22,
+"title": "Neutralization and how to practice balancing",
+"start": "51:35",
+"cues": [
+{
+"id": "S22-01",
+"t0": 3095,
+"t1": 3100,
+"start": "51:35",
+"end": "51:40",
+"text": "Last reaction category, neutralization.",
+"kind": "lecture"
+},
+{
+"id": "S22-02",
+"t0": 3100,
+"t1": 3105,
+"start": "51:40",
+"end": "51:45",
+"text": "A student is heading out. Yusuf stops to check on them.",
+"kind": "lecture"
+},
+{
+"id": "S22-03",
+"t0": 3105,
+"t1": 3110,
+"start": "51:45",
+"end": "51:50",
+"text": "He encourages them to go take care of it.",
+"kind": "lecture"
+},
+{
+"id": "S22-04",
+"t0": 3110,
+"t1": 3115,
+"start": "51:50",
+"end": "51:55",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S22-05",
+"t0": 3115,
+"t1": 3120,
+"start": "51:55",
+"end": "52:00",
+"text": "A quip about already being in class on a Sunday gets agreement. Yusuf asks for a text.",
+"kind": "lecture"
+},
+{
+"id": "S22-06",
+"t0": 3120,
+"t1": 3125,
+"start": "52:00",
+"end": "52:05",
+"text": "Combine an acid, which can donate a proton, with a base, which can accept one.",
+"kind": "lecture"
+},
+{
+"id": "S22-07",
+"t0": 3125,
+"t1": 3130,
+"start": "52:05",
+"end": "52:10",
+"text": "Take sodium hydroxide, NaOH, and hydrochloric acid, HCl.",
+"kind": "lecture"
+},
+{
+"id": "S22-08",
+"t0": 3130,
+"t1": 3135,
+"start": "52:10",
+"end": "52:15",
+"text": "Caption check — The salt’s name is cut short. The balanced reaction is NaOH + HCl → NaCl + H₂O. Sodium metal would leave chlorine unaccounted for.",
+"kind": "correction"
+},
+{
+"id": "S22-09",
+"t0": 3135,
+"t1": 3145,
+"start": "52:15",
+"end": "52:25",
+"text": "Here the salt stays dissolved. Study note — H⁺ and OH⁻ form water. Na⁺ and Cl⁻ remain in solution.",
+"kind": "lecture"
+},
+{
+"id": "S22-10",
+"t0": 3145,
+"t1": 3155,
+"start": "52:25",
+"end": "52:35",
+"text": "Time check. He thinks there are about ten minutes left. The next topic starts after a short caption gap.",
+"kind": "lecture"
+},
+{
+"id": "S22-11",
+"t0": 3155,
+"t1": 3160,
+"start": "52:35",
+"end": "52:40",
+"text": "Balancing chemical equations gets its own discussion.",
+"kind": "lecture"
+},
+{
+"id": "S22-12",
+"t0": 3160,
+"t1": 3165,
+"start": "52:40",
+"end": "52:45",
+"text": "He can’t build the whole skill in one sitting.",
+"kind": "lecture"
+},
+{
+"id": "S22-13",
+"t0": 3165,
+"t1": 3170,
+"start": "52:45",
+"end": "52:50",
+"text": "You need a stack of problems to practice until counting atoms becomes automatic.",
+"kind": "lecture"
+},
+{
+"id": "S22-14",
+"t0": 3170,
+"t1": 3175,
+"start": "52:50",
+"end": "52:55",
+"text": "He hopes a previous chemistry class left enough time for that.",
+"kind": "lecture"
+},
+{
+"id": "S22-15",
+"t0": 3175,
+"t1": 3180,
+"start": "52:55",
+"end": "53:00",
+"text": "Here he’ll show the general approach on one longer problem.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S23",
+"seq": 23,
+"title": "Balance the combustion of C₉H₂₀ from scratch",
+"start": "53:00",
+"cues": [
+{
+"id": "S23-01",
+"t0": 3180,
+"t1": 3185,
+"start": "53:00",
+"end": "53:05",
+"text": "Start with the fuel C₉H₂₀. Study note — That’s nine carbon atoms and twenty hydrogen atoms per molecule.",
+"kind": "lecture"
+},
+{
+"id": "S23-02",
+"t0": 3185,
+"t1": 3190,
+"start": "53:05",
+"end": "53:10",
+"text": "React it with oxygen. Water is one product. What else must be there?",
+"kind": "lecture"
+},
+{
+"id": "S23-03",
+"t0": 3190,
+"t1": 3195,
+"start": "53:10",
+"end": "53:15",
+"text": "Carbon dioxide. Write the unbalanced skeleton C₉H₂₀ + O₂ → H₂O + CO₂.",
+"kind": "lecture"
+},
+{
+"id": "S23-04",
+"t0": 3195,
+"t1": 3200,
+"start": "53:15",
+"end": "53:20",
+"text": "Something should jump out immediately.",
+"kind": "lecture"
+},
+{
+"id": "S23-05",
+"t0": 3200,
+"t1": 3205,
+"start": "53:20",
+"end": "53:25",
+"text": "Nine carbons on the left. Only one in the CO₂ written on the right.",
+"kind": "lecture"
+},
+{
+"id": "S23-06",
+"t0": 3205,
+"t1": 3215,
+"start": "53:25",
+"end": "53:35",
+"text": "Nine is odd. One way to make that count even would be to double the fuel.",
+"kind": "lecture"
+},
+{
+"id": "S23-07",
+"t0": 3215,
+"t1": 3225,
+"start": "53:35",
+"end": "53:45",
+"text": "Before dropping in a 2, look around. Is another carbon count already odd?",
+"kind": "lecture"
+},
+{
+"id": "S23-08",
+"t0": 3225,
+"t1": 3235,
+"start": "53:45",
+"end": "53:55",
+"text": "He’s playing on two meanings of even. The first means divisible by two.",
+"kind": "lecture"
+},
+{
+"id": "S23-09",
+"t0": 3235,
+"t1": 3245,
+"start": "53:55",
+"end": "54:05",
+"text": "The second means equal on the two sides.",
+"kind": "lecture"
+},
+{
+"id": "S23-10",
+"t0": 3245,
+"t1": 3255,
+"start": "54:05",
+"end": "54:15",
+"text": "MCAT check — Matching each element is the requirement. Making a count divisible by two is just a helpful move in some equations.",
+"kind": "correction"
+},
+{
+"id": "S23-11",
+"t0": 3255,
+"t1": 3260,
+"start": "54:15",
+"end": "54:20",
+"text": "Here both carbon counts are odd, so try matching them directly.",
+"kind": "lecture"
+},
+{
+"id": "S23-12",
+"t0": 3260,
+"t1": 3265,
+"start": "54:20",
+"end": "54:25",
+"text": "Put 9 in front of CO₂. He slips in a gun joke about dropping a nine.",
+"kind": "lecture"
+},
+{
+"id": "S23-13",
+"t0": 3265,
+"t1": 3275,
+"start": "54:25",
+"end": "54:35",
+"text": "Check what that move did to the other atom in CO₂. Did it make balancing oxygen more awkward?",
+"kind": "lecture"
+},
+{
+"id": "S23-14",
+"t0": 3275,
+"t1": 3285,
+"start": "54:35",
+"end": "54:45",
+"text": "No. Nine CO₂ give 18 O atoms. Carbon now matches.",
+"kind": "lecture"
+},
+{
+"id": "S23-15",
+"t0": 3285,
+"t1": 3290,
+"start": "54:45",
+"end": "54:50",
+"text": "Next, hydrogen. You need 20 H on the product side and get two per H₂O.",
+"kind": "lecture"
+},
+{
+"id": "S23-16",
+"t0": 3290,
+"t1": 3295,
+"start": "54:50",
+"end": "54:55",
+"text": "Put 10 in front of water. That gives 20 H and adds 10 O.",
+"kind": "lecture"
+},
+{
+"id": "S23-17",
+"t0": 3295,
+"t1": 3300,
+"start": "54:55",
+"end": "55:00",
+"text": "Did the 10 introduce a pesky odd count? No. Now combine the oxygen totals.",
+"kind": "lecture"
+},
+{
+"id": "S23-18",
+"t0": 3300,
+"t1": 3305,
+"start": "55:00",
+"end": "55:05",
+"text": "10 + 18 = 28 O atoms. They enter in pairs, so place 14 in front of O₂.",
+"kind": "lecture"
+},
+{
+"id": "S23-19",
+"t0": 3305,
+"t1": 3315,
+"start": "55:05",
+"end": "55:15",
+"text": "C₉H₂₀ + 14O₂ → 10H₂O + 9CO₂. Are 1, 14, 10 and 9 all divisible by some integer bigger than one?",
+"kind": "lecture"
+},
+{
+"id": "S23-20",
+"t0": 3315,
+"t1": 3320,
+"start": "55:15",
+"end": "55:20",
+"text": "No. Remember the invisible 1 in front of the fuel. These are already the smallest whole-number coefficients.",
+"kind": "lecture"
+},
+{
+"id": "S23-21",
+"t0": 3320,
+"t1": 3325,
+"start": "55:20",
+"end": "55:25",
+"text": "Final count — Each side has 9 C, 20 H and 28 O.",
+"kind": "lecture"
+},
+{
+"id": "S23-22",
+"t0": 3325,
+"t1": 3330,
+"start": "55:25",
+"end": "55:30",
+"text": "Add charged species and there’s another constraint. You have to balance total charge too. He saves that for redox, reactions involving electron transfer.",
+"kind": "lecture"
+},
+{
+"id": "S23-23",
+"t0": 3330,
+"t1": 3340,
+"start": "55:30",
+"end": "55:40",
+"text": "Redox is one of his favorites. He promises a very different way to understand electricity.",
+"kind": "lecture"
+},
+{
+"id": "S23-24",
+"t0": 3340,
+"t1": 3345,
+"start": "55:40",
+"end": "55:45",
+"text": "Batteries will get the full marker-by-marker treatment.",
+"kind": "lecture"
+},
+{
+"id": "S23-25",
+"t0": 3345,
+"t1": 3355,
+"start": "55:45",
+"end": "55:55",
+"text": "He previews a comparison between mitochondria and a spectacularly efficient battery. Study note — Treat that as enthusiasm for the analogy, not an efficiency ranking.",
+"kind": "lecture"
+},
+{
+"id": "S23-26",
+"t0": 3355,
+"t1": 3365,
+"start": "55:55",
+"end": "56:05",
+"text": "He credits God for designing it, which gets a laugh.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S24",
+"seq": 24,
+"title": "A detour on how to ask a better question",
+"start": "56:05",
+"cues": [
+{
+"id": "S24-01",
+"t0": 3365,
+"t1": 3375,
+"start": "56:05",
+"end": "56:15",
+"text": "Back to the two meanings of even. Make a count divisible by two when useful, and ultimately make the sides equal.",
+"kind": "lecture"
+},
+{
+"id": "S24-02",
+"t0": 3375,
+"t1": 3380,
+"start": "56:15",
+"end": "56:20",
+"text": "For anyone who arrived late, he recaps his earlier outburst over a viewer’s comment.",
+"kind": "lecture"
+},
+{
+"id": "S24-03",
+"t0": 3380,
+"t1": 3390,
+"start": "56:20",
+"end": "56:30",
+"text": "The request was to keep his religion out of the lessons.",
+"kind": "lecture"
+},
+{
+"id": "S24-04",
+"t0": 3390,
+"t1": 3405,
+"start": "56:30",
+"end": "56:45",
+"text": "His answer remains blunt. People can mind their own business or teach the material themselves.",
+"kind": "lecture"
+},
+{
+"id": "S24-05",
+"t0": 3405,
+"t1": 3415,
+"start": "56:45",
+"end": "56:55",
+"text": "He offers a life lesson for the students still in college or under 25.",
+"kind": "lecture"
+},
+{
+"id": "S24-06",
+"t0": 3415,
+"t1": 3420,
+"start": "56:55",
+"end": "57:00",
+"text": "The room laughs before he gets into it.",
+"kind": "lecture"
+},
+{
+"id": "S24-07",
+"t0": 3420,
+"t1": 3425,
+"start": "57:00",
+"end": "57:05",
+"text": "Suppose somebody does something you dislike.",
+"kind": "lecture"
+},
+{
+"id": "S24-08",
+"t0": 3425,
+"t1": 3435,
+"start": "57:05",
+"end": "57:15",
+"text": "Opening with why would X do Y? can sound like you’ve already judged them.",
+"kind": "lecture"
+},
+{
+"id": "S24-09",
+"t0": 3435,
+"t1": 3440,
+"start": "57:15",
+"end": "57:20",
+"text": "Try asking what reason X might have for thinking they should do Y.",
+"kind": "lecture"
+},
+{
+"id": "S24-10",
+"t0": 3440,
+"t1": 3445,
+"start": "57:20",
+"end": "57:25",
+"text": "Start with the assumption that the action makes some sense to the person taking it.",
+"kind": "lecture"
+},
+{
+"id": "S24-11",
+"t0": 3445,
+"t1": 3450,
+"start": "57:25",
+"end": "57:30",
+"text": "If you can’t find a reasonable explanation, ask them.",
+"kind": "lecture"
+},
+{
+"id": "S24-12",
+"t0": 3450,
+"t1": 3455,
+"start": "57:30",
+"end": "57:35",
+"text": "For something personal like religion, he thinks there’s an even better phrasing.",
+"kind": "lecture"
+},
+{
+"id": "S24-13",
+"t0": 3455,
+"t1": 3465,
+"start": "57:35",
+"end": "57:45",
+"text": "Ask what compels that person to act that way.",
+"kind": "lecture"
+},
+{
+"id": "S24-14",
+"t0": 3465,
+"t1": 3470,
+"start": "57:45",
+"end": "57:50",
+"text": "The change in language can make the question less rude.",
+"kind": "lecture"
+},
+{
+"id": "S24-15",
+"t0": 3470,
+"t1": 3475,
+"start": "57:50",
+"end": "57:55",
+"text": "He hears an accusation in the first wording.",
+"kind": "lecture"
+},
+{
+"id": "S24-16",
+"t0": 3475,
+"t1": 3485,
+"start": "57:55",
+"end": "58:05",
+"text": "The alternative signals curiosity. You’re leaving space for an actual answer.",
+"kind": "lecture"
+},
+{
+"id": "S24-17",
+"t0": 3485,
+"t1": 3490,
+"start": "58:05",
+"end": "58:10",
+"text": "His takeaway is to stay curious and be considerate. Is everybody good on balancing?",
+"kind": "lecture"
+},
+{
+"id": "S24-18",
+"t0": 3490,
+"t1": 3500,
+"start": "58:10",
+"end": "58:20",
+"text": "He calls the detour a bit of philosophy and linguistics. Wording matters.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S25",
+"seq": 25,
+"title": "What practicing MCAT questions should look like",
+"start": "58:20",
+"cues": [
+{
+"id": "S25-01",
+"t0": 3500,
+"t1": 3505,
+"start": "58:20",
+"end": "58:25",
+"text": "What about using stoichiometry on actual problems?",
+"kind": "lecture"
+},
+{
+"id": "S25-02",
+"t0": 3505,
+"t1": 3510,
+"start": "58:25",
+"end": "58:30",
+"text": "He plans to gather practice questions and work through them with the class at the next meeting.",
+"kind": "lecture"
+},
+{
+"id": "S25-03",
+"t0": 3510,
+"t1": 3515,
+"start": "58:30",
+"end": "58:35",
+"text": "Students struggle here often enough that he’d like to set aside real practice time.",
+"kind": "lecture"
+},
+{
+"id": "S25-04",
+"t0": 3515,
+"t1": 3520,
+"start": "58:35",
+"end": "58:40",
+"text": "He considers filming some of it at home and previews a few upcoming videos.",
+"kind": "lecture"
+},
+{
+"id": "S25-05",
+"t0": 3520,
+"t1": 3525,
+"start": "58:40",
+"end": "58:45",
+"text": "First, how to use UWorld, a bank of practice questions.",
+"kind": "lecture"
+},
+{
+"id": "S25-06",
+"t0": 3525,
+"t1": 3530,
+"start": "58:45",
+"end": "58:50",
+"text": "The part he really wants to cover is how to review the questions afterward.",
+"kind": "lecture"
+},
+{
+"id": "S25-07",
+"t0": 3530,
+"t1": 3535,
+"start": "58:50",
+"end": "58:55",
+"text": "How can you tell if you’re learning from a block you just finished?",
+"kind": "lecture"
+},
+{
+"id": "S25-08",
+"t0": 3535,
+"t1": 3545,
+"start": "58:55",
+"end": "59:05",
+"text": "His benchmark for a beginner getting about half right is at least an hour for ten questions, including review.",
+"kind": "lecture"
+},
+{
+"id": "S25-09",
+"t0": 3545,
+"t1": 3550,
+"start": "59:05",
+"end": "59:10",
+"text": "Read, analyze, answer, then go through every explanation. Write down what went wrong and explain it back to yourself.",
+"kind": "lecture"
+},
+{
+"id": "S25-10",
+"t0": 3550,
+"t1": 3555,
+"start": "59:10",
+"end": "59:15",
+"text": "That’s why he budgets so much time per set at first. Study note — This is his review advice, separate from timed exam pacing.",
+"kind": "lecture"
+},
+{
+"id": "S25-11",
+"t0": 3555,
+"t1": 3560,
+"start": "59:15",
+"end": "59:20",
+"text": "He plays out a scenario where a new student proudly reports finishing 70 questions yesterday. His follow-up is whether that took seven hours.",
+"kind": "lecture"
+},
+{
+"id": "S25-12",
+"t0": 3560,
+"t1": 3565,
+"start": "59:20",
+"end": "59:25",
+"text": "Three hours? He doubts they did the review that makes that volume worthwhile.",
+"kind": "lecture"
+},
+{
+"id": "S25-13",
+"t0": 3565,
+"t1": 3570,
+"start": "59:25",
+"end": "59:30",
+"text": "Next planned lesson, VSEPR. Term help — Valence-shell electron-pair repulsion is a way to predict molecular shape from how electron groups spread out.",
+"kind": "lecture"
+},
+{
+"id": "S25-14",
+"t0": 3570,
+"t1": 3580,
+"start": "59:30",
+"end": "59:40",
+"text": "He wants to use PhET simulations to show different shapes and type up notes as he goes.",
+"kind": "lecture"
+},
+{
+"id": "S25-15",
+"t0": 3580,
+"t1": 3585,
+"start": "59:40",
+"end": "59:45",
+"text": "Stoichiometry practice could happen in person. He checks with the class.",
+"kind": "lecture"
+},
+{
+"id": "S25-16",
+"t0": 3585,
+"t1": 3590,
+"start": "59:45",
+"end": "59:50",
+"text": "Maybe VSEPR could happen there too.",
+"kind": "lecture"
+},
+{
+"id": "S25-17",
+"t0": 3590,
+"t1": 3595,
+"start": "59:50",
+"end": "59:55",
+"text": "Project it for the room and record the laptop screen, like the CARS session on reading and reasoning.",
+"kind": "lecture"
+},
+{
+"id": "S25-18",
+"t0": 3595,
+"t1": 3605,
+"start": "59:55",
+"end": "1:00:05",
+"text": "He remembers that the CARS webinar still needs to be uploaded.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S26",
+"seq": 26,
+"title": "Polyatomic ions and the chlorine oxygen ladder",
+"start": "1:00:05",
+"cues": [
+{
+"id": "S26-01",
+"t0": 3605,
+"t1": 3610,
+"start": "1:00:05",
+"end": "1:00:10",
+"text": "Final topic. You’ve already seen positive ions (cations) and negative ions (anions).",
+"kind": "lecture"
+},
+{
+"id": "S26-02",
+"t0": 3610,
+"t1": 3620,
+"start": "1:00:10",
+"end": "1:00:20",
+"text": "Which ions made from several atoms should you recognize?",
+"kind": "lecture"
+},
+{
+"id": "S26-03",
+"t0": 3620,
+"t1": 3625,
+"start": "1:00:20",
+"end": "1:00:25",
+"text": "A polyatomic ion is a group of atoms carrying an overall electric charge.",
+"kind": "lecture"
+},
+{
+"id": "S26-04",
+"t0": 3625,
+"t1": 3630,
+"start": "1:00:25",
+"end": "1:00:30",
+"text": "The atoms within that group are held together by covalent bonds.",
+"kind": "lecture"
+},
+{
+"id": "S26-05",
+"t0": 3630,
+"t1": 3635,
+"start": "1:00:30",
+"end": "1:00:35",
+"text": "How can something sharing electrons still have a charge? Study note — Count the electrons of the whole group. The total can differ from what the neutral atoms would bring.",
+"kind": "lecture"
+},
+{
+"id": "S26-06",
+"t0": 3635,
+"t1": 3640,
+"start": "1:00:35",
+"end": "1:00:40",
+"text": "Yusuf mentions formal charge, a bookkeeping method for assigning that overall charge to particular atoms in a drawing.",
+"kind": "lecture"
+},
+{
+"id": "S26-07",
+"t0": 3640,
+"t1": 3645,
+"start": "1:00:40",
+"end": "1:00:45",
+"text": "He doesn’t plan a long formal-charge lesson here.",
+"kind": "lecture"
+},
+{
+"id": "S26-08",
+"t0": 3645,
+"t1": 3650,
+"start": "1:00:45",
+"end": "1:00:50",
+"text": "Check the signs — The rapid captioned shortcut is ambiguous. Use formal charge = neutral valence electrons − (bond lines + nonbonding electron dots). A double bond counts as two lines. Each lone pair contributes two dots.",
+"kind": "correction"
+},
+{
+"id": "S26-09",
+"t0": 3650,
+"t1": 3655,
+"start": "1:00:50",
+"end": "1:00:55",
+"text": "Now for the names. The captions repeatedly drop the oxygen symbol in this section. The formulas below follow the named ions.",
+"kind": "lecture"
+},
+{
+"id": "S26-10",
+"t0": 3655,
+"t1": 3660,
+"start": "1:00:55",
+"end": "1:01:00",
+"text": "What’s ClO₃⁻ called? Start here as your reference point.",
+"kind": "lecture"
+},
+{
+"id": "S26-11",
+"t0": 3660,
+"t1": 3665,
+"start": "1:01:00",
+"end": "1:01:05",
+"text": "Chlorate. One chlorine, three oxygens, overall charge −1.",
+"kind": "lecture"
+},
+{
+"id": "S26-12",
+"t0": 3665,
+"t1": 3670,
+"start": "1:01:05",
+"end": "1:01:10",
+"text": "What if the central atom stays the same but the number of oxygens changes?",
+"kind": "lecture"
+},
+{
+"id": "S26-13",
+"t0": 3670,
+"t1": 3675,
+"start": "1:01:10",
+"end": "1:01:15",
+"text": "Try taking away one oxygen. You get ClO₂⁻.",
+"kind": "lecture"
+},
+{
+"id": "S26-14",
+"t0": 3675,
+"t1": 3680,
+"start": "1:01:15",
+"end": "1:01:20",
+"text": "Take away one more. That gives ClO⁻.",
+"kind": "lecture"
+},
+{
+"id": "S26-15",
+"t0": 3680,
+"t1": 3685,
+"start": "1:01:20",
+"end": "1:01:25",
+"text": "Or go one above the starting point and you get ClO₄⁻.",
+"kind": "lecture"
+},
+{
+"id": "S26-16",
+"t0": 3685,
+"t1": 3690,
+"start": "1:01:25",
+"end": "1:01:30",
+"text": "Each step up or down this oxygen ladder changes part of the name.",
+"kind": "lecture"
+},
+{
+"id": "S26-17",
+"t0": 3690,
+"t1": 3700,
+"start": "1:01:30",
+"end": "1:01:40",
+"text": "He pauses to circle parts of the notation so the small marks don’t get confused. The markings themselves aren’t visible here.",
+"kind": "lecture"
+},
+{
+"id": "S26-18",
+"t0": 3700,
+"t1": 3705,
+"start": "1:01:40",
+"end": "1:01:45",
+"text": "ClO₂⁻ = chlorite. One fewer oxygen than chlorate changes -ate to -ite.",
+"kind": "lecture"
+},
+{
+"id": "S26-19",
+"t0": 3705,
+"t1": 3710,
+"start": "1:01:45",
+"end": "1:01:50",
+"text": "ClO⁻ = hypochlorite. The hypo- prefix puts it one step below chlorite.",
+"kind": "lecture"
+},
+{
+"id": "S26-20",
+"t0": 3710,
+"t1": 3720,
+"start": "1:01:50",
+"end": "1:02:00",
+"text": "ClO₄⁻ = perchlorate. One oxygen above chlorate.",
+"kind": "lecture"
+},
+{
+"id": "S26-21",
+"t0": 3720,
+"t1": 3725,
+"start": "1:02:00",
+"end": "1:02:05",
+"text": "The temptation is to say hyper- to go with hypo-. Use per- at the top.",
+"kind": "lecture"
+},
+{
+"id": "S26-22",
+"t0": 3725,
+"t1": 3730,
+"start": "1:02:05",
+"end": "1:02:10",
+"text": "Next identification question. The formula itself isn’t spoken clearly.",
+"kind": "lecture"
+},
+{
+"id": "S26-23",
+"t0": 3730,
+"t1": 3735,
+"start": "1:02:10",
+"end": "1:02:15",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S26-24",
+"t0": 3735,
+"t1": 3740,
+"start": "1:02:15",
+"end": "1:02:20",
+"text": "The answer is bicarbonate, HCO₃⁻, also called hydrogen carbonate.",
+"kind": "lecture"
+},
+{
+"id": "S26-25",
+"t0": 3740,
+"t1": 3745,
+"start": "1:02:20",
+"end": "1:02:25",
+"text": "It’s part of the bicarbonate buffer system. Study note — A buffer helps resist a change in pH when acid or base is added.",
+"kind": "lecture"
+}
+]
+},
+{
+"id": "S27",
+"seq": 27,
+"title": "Ions to know, from ammonium to permanganate",
+"start": "1:02:25",
+"cues": [
+{
+"id": "S27-01",
+"t0": 3745,
+"t1": 3755,
+"start": "1:02:25",
+"end": "1:02:35",
+"text": "Yusuf wants the class to learn the following list regardless of predictions about what the test will ask.",
+"kind": "lecture"
+},
+{
+"id": "S27-02",
+"t0": 3755,
+"t1": 3760,
+"start": "1:02:35",
+"end": "1:02:40",
+"text": "NH₄⁺. What’s the name?",
+"kind": "lecture"
+},
+{
+"id": "S27-03",
+"t0": 3760,
+"t1": 3765,
+"start": "1:02:40",
+"end": "1:02:45",
+"text": "Ammonium. Study note — NH₃ is neutral ammonia. Adding H⁺ gives NH₄⁺.",
+"kind": "lecture"
+},
+{
+"id": "S27-04",
+"t0": 3765,
+"t1": 3770,
+"start": "1:02:45",
+"end": "1:02:50",
+"text": "C₂H₃O₂⁻. Can you name it?",
+"kind": "lecture"
+},
+{
+"id": "S27-05",
+"t0": 3770,
+"t1": 3775,
+"start": "1:02:50",
+"end": "1:02:55",
+"text": "Acetate, often written CH₃COO⁻.",
+"kind": "lecture"
+},
+{
+"id": "S27-06",
+"t0": 3775,
+"t1": 3780,
+"start": "1:02:55",
+"end": "1:03:00",
+"text": "He wants to draw this one because of how often it appears in organic chemistry.",
+"kind": "lecture"
+},
+{
+"id": "S27-07",
+"t0": 3780,
+"t1": 3785,
+"start": "1:03:00",
+"end": "1:03:05",
+"text": "Acetate is the conjugate base of acetic acid, the acid in vinegar. Meaning — Remove H⁺ from CH₃COOH and you have CH₃COO⁻.",
+"kind": "lecture"
+},
+{
+"id": "S27-08",
+"t0": 3785,
+"t1": 3795,
+"start": "1:03:05",
+"end": "1:03:15",
+"text": "Ethanol metabolism leads here too. Study note — The fuller sequence is ethanol → acetaldehyde → acetate, the predominant form at physiological pH.",
+"kind": "lecture"
+},
+{
+"id": "S27-09",
+"t0": 3795,
+"t1": 3800,
+"start": "1:03:15",
+"end": "1:03:20",
+"text": "Picture a carbon atom triple-bonded to nitrogen, with one lone pair on each end.",
+"kind": "lecture"
+},
+{
+"id": "S27-10",
+"t0": 3800,
+"t1": 3805,
+"start": "1:03:20",
+"end": "1:03:25",
+"text": "Put the formal −1 charge on carbon. That’s cyanide, CN⁻.",
+"kind": "lecture"
+},
+{
+"id": "S27-11",
+"t0": 3805,
+"t1": 3810,
+"start": "1:03:25",
+"end": "1:03:30",
+"text": "No new speech verified. Study check — Carbon has 4 valence electrons. Subtract 3 bond lines and 2 lone-pair dots. 4 − 3 − 2 = −1. Nitrogen gives 5 − 3 − 2 = 0.",
+"kind": "lecture"
+},
+{
+"id": "S27-12",
+"t0": 3810,
+"t1": 3815,
+"start": "1:03:30",
+"end": "1:03:35",
+"text": "What if we attach H? Is hydrogen cyanide a legitimate name?",
+"kind": "lecture"
+},
+{
+"id": "S27-13",
+"t0": 3815,
+"t1": 3825,
+"start": "1:03:35",
+"end": "1:03:45",
+"text": "Correction — Yusuf rejects that name in favor of hydrocyanic acid. Hydrogen cyanide is valid for HCN. Hydrocyanic acid is the conventional name for its aqueous acid solution.",
+"kind": "correction"
+},
+{
+"id": "S27-14",
+"t0": 3825,
+"t1": 3830,
+"start": "1:03:45",
+"end": "1:03:50",
+"text": "Next up, MnO₄⁻. Keep the lowercase n with Mn, the symbol for manganese.",
+"kind": "lecture"
+},
+{
+"id": "S27-15",
+"t0": 3830,
+"t1": 3835,
+"start": "1:03:50",
+"end": "1:03:55",
+"text": "Permanganate. Four oxygens and a single negative charge.",
+"kind": "lecture"
+},
+{
+"id": "S27-16",
+"t0": 3835,
+"t1": 3845,
+"start": "1:03:55",
+"end": "1:04:05",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+}
+]
+},
+{
+"id": "S28",
+"seq": 28,
+"title": "Sulfur substitutions and a homework question",
+"start": "1:04:05",
+"cues": [
+{
+"id": "S28-01",
+"t0": 3845,
+"t1": 3850,
+"start": "1:04:05",
+"end": "1:04:10",
+"text": "He says this more complicated example is just to illustrate a pattern. No need to copy everything.",
+"kind": "lecture"
+},
+{
+"id": "S28-02",
+"t0": 3850,
+"t1": 3855,
+"start": "1:04:10",
+"end": "1:04:15",
+"text": "Start with cyanide and add sulfur to the picture.",
+"kind": "lecture"
+},
+{
+"id": "S28-03",
+"t0": 3855,
+"t1": 3860,
+"start": "1:04:15",
+"end": "1:04:20",
+"text": "His naming hint is to listen for thio- when sulfur shows up.",
+"kind": "lecture"
+},
+{
+"id": "S28-04",
+"t0": 3860,
+"t1": 3865,
+"start": "1:04:20",
+"end": "1:04:25",
+"text": "SCN⁻ = thiocyanate. The name ties the sulfur to the cyanide example.",
+"kind": "lecture"
+},
+{
+"id": "S28-05",
+"t0": 3865,
+"t1": 3875,
+"start": "1:04:25",
+"end": "1:04:35",
+"text": "Replace the oxygen in an alcohol group, R–OH, with sulfur. R–SH is a thiol.",
+"kind": "lecture"
+},
+{
+"id": "S28-06",
+"t0": 3875,
+"t1": 3880,
+"start": "1:04:35",
+"end": "1:04:40",
+"text": "The related ester example is a thioester. Study note — Compare R–C(=O)–O–R′ with R–C(=O)–S–R′.",
+"kind": "lecture"
+},
+{
+"id": "S28-07",
+"t0": 3880,
+"t1": 3890,
+"start": "1:04:40",
+"end": "1:04:50",
+"text": "Periodic table question — Why can oxygen and sulfur fill similar positions in these compounds?",
+"kind": "lecture"
+},
+{
+"id": "S28-08",
+"t0": 3890,
+"t1": 3895,
+"start": "1:04:50",
+"end": "1:04:55",
+"text": "He encourages a quiet student to repeat the answer. The elements are in the same group, a vertical column.",
+"kind": "lecture"
+},
+{
+"id": "S28-09",
+"t0": 3895,
+"t1": 3905,
+"start": "1:04:55",
+"end": "1:05:05",
+"text": "He runs across a row from boron through fluorine, then back from chlorine through sulfur, phosphorus, silicon and aluminum.",
+"kind": "lecture"
+},
+{
+"id": "S28-10",
+"t0": 3905,
+"t1": 3910,
+"start": "1:05:05",
+"end": "1:05:10",
+"text": "O and S are in group 16. Each has six valence electrons, the outer electrons involved in bonding.",
+"kind": "lecture"
+},
+{
+"id": "S28-11",
+"t0": 3910,
+"t1": 3915,
+"start": "1:05:10",
+"end": "1:05:15",
+"text": "Study note — Similar bonding patterns explain the analogy. Swapping O and S can still change a compound’s properties.",
+"kind": "lecture"
+},
+{
+"id": "S28-12",
+"t0": 3915,
+"t1": 3925,
+"start": "1:05:15",
+"end": "1:05:25",
+"text": "If those first two substitutions are possible, can the next one happen too?",
+"kind": "lecture"
+},
+{
+"id": "S28-13",
+"t0": 3925,
+"t1": 3930,
+"start": "1:05:25",
+"end": "1:05:30",
+"text": "No new speech verified. Board limitation — He refers to several structures only by pointing words. The exact third structure isn’t recoverable from these captions.",
+"kind": "lecture"
+},
+{
+"id": "S28-14",
+"t0": 3930,
+"t1": 3935,
+"start": "1:05:30",
+"end": "1:05:35",
+"text": "That last question is homework.",
+"kind": "lecture"
+},
+{
+"id": "S28-15",
+"t0": 3935,
+"t1": 3940,
+"start": "1:05:35",
+"end": "1:05:40",
+"text": "Bring an answer back to class. There’s no captioned solution here.",
+"kind": "lecture"
+},
+{
+"id": "S28-16",
+"t0": 3940,
+"t1": 3945,
+"start": "1:05:40",
+"end": "1:05:45",
+"text": "The letters Cr launch a Cristiano Ronaldo joke. In chemistry they stand for chromium.",
+"kind": "lecture"
+},
+{
+"id": "S28-17",
+"t0": 3945,
+"t1": 3950,
+"start": "1:05:45",
+"end": "1:05:50",
+"text": "CrO₄²⁻. Can you name it?",
+"kind": "lecture"
+},
+{
+"id": "S28-18",
+"t0": 3950,
+"t1": 3955,
+"start": "1:05:50",
+"end": "1:05:55",
+"text": "Chromate.",
+"kind": "lecture"
+},
+{
+"id": "S28-19",
+"t0": 3955,
+"t1": 3960,
+"start": "1:05:55",
+"end": "1:06:00",
+"text": "What about Cr₂O₇²⁻? There are now two chromiums and seven oxygens.",
+"kind": "lecture"
+},
+{
+"id": "S28-20",
+"t0": 3960,
+"t1": 3965,
+"start": "1:06:00",
+"end": "1:06:05",
+"text": "Dichromate. The overall charge is still −2.",
+"kind": "lecture"
+},
+{
+"id": "S28-21",
+"t0": 3965,
+"t1": 3975,
+"start": "1:06:05",
+"end": "1:06:15",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+}
+]
+},
+{
+"id": "S29",
+"seq": 29,
+"title": "Final naming round and goodbye",
+"start": "1:06:15",
+"cues": [
+{
+"id": "S29-01",
+"t0": 3975,
+"t1": 3985,
+"start": "1:06:15",
+"end": "1:06:25",
+"text": "A few more ions didn’t make it into his notes. He jokes that he probably just didn’t bother writing them down.",
+"kind": "lecture"
+},
+{
+"id": "S29-02",
+"t0": 3985,
+"t1": 3990,
+"start": "1:06:25",
+"end": "1:06:30",
+"text": "NO₃⁻. The captions don’t capture the class answer. Study answer — Nitrate.",
+"kind": "lecture"
+},
+{
+"id": "S29-03",
+"t0": 3990,
+"t1": 3995,
+"start": "1:06:30",
+"end": "1:06:35",
+"text": "He asks twice for a louder answer, then accepts it.",
+"kind": "lecture"
+},
+{
+"id": "S29-04",
+"t0": 3995,
+"t1": 4000,
+"start": "1:06:35",
+"end": "1:06:40",
+"text": "The microphone barely picks up the students, but he can hear even the quiet replies.",
+"kind": "lecture"
+},
+{
+"id": "S29-05",
+"t0": 4000,
+"t1": 4005,
+"start": "1:06:40",
+"end": "1:06:45",
+"text": "If you’re going to risk a wrong answer, say it loudly so he doesn’t have to ask twice and put you on the spot.",
+"kind": "lecture"
+},
+{
+"id": "S29-06",
+"t0": 4005,
+"t1": 4010,
+"start": "1:06:45",
+"end": "1:06:50",
+"text": "He invites everyone to just call out the next one.",
+"kind": "lecture"
+},
+{
+"id": "S29-07",
+"t0": 4010,
+"t1": 4015,
+"start": "1:06:50",
+"end": "1:06:55",
+"text": "SO₄²⁻ → sulfate. That reply earns praise for volume and a request for even more.",
+"kind": "lecture"
+},
+{
+"id": "S29-08",
+"t0": 4015,
+"t1": 4020,
+"start": "1:06:55",
+"end": "1:07:00",
+"text": "Next, PO₄³⁻. The automatic text drops the O again.",
+"kind": "lecture"
+},
+{
+"id": "S29-09",
+"t0": 4020,
+"t1": 4025,
+"start": "1:07:00",
+"end": "1:07:05",
+"text": "Phosphate. Four oxygen atoms, charge −3.",
+"kind": "lecture"
+},
+{
+"id": "S29-10",
+"t0": 4025,
+"t1": 4030,
+"start": "1:07:05",
+"end": "1:07:10",
+"text": "He calls this one tricky. What’s O₂²⁻?",
+"kind": "lecture"
+},
+{
+"id": "S29-11",
+"t0": 4030,
+"t1": 4035,
+"start": "1:07:10",
+"end": "1:07:15",
+"text": "Peroxide. Study note — The −2 belongs to the whole pair. Each oxygen has oxidation number −1.",
+"kind": "lecture"
+},
+{
+"id": "S29-12",
+"t0": 4035,
+"t1": 4040,
+"start": "1:07:15",
+"end": "1:07:20",
+"text": "Where have you heard that name? Hydrogen peroxide, H₂O₂.",
+"kind": "lecture"
+},
+{
+"id": "S29-13",
+"t0": 4040,
+"t1": 4045,
+"start": "1:07:20",
+"end": "1:07:25",
+"text": "The captions leave only a short fragment. It’s unclear what the class is discussing.",
+"kind": "lecture"
+},
+{
+"id": "S29-14",
+"t0": 4045,
+"t1": 4050,
+"start": "1:07:25",
+"end": "1:07:30",
+"text": "Caption gap. No additional speech verified.",
+"kind": "gap"
+},
+{
+"id": "S29-15",
+"t0": 4050,
+"t1": 4055,
+"start": "1:07:30",
+"end": "1:07:35",
+"text": "He thanks viewers.",
+"kind": "lecture"
+},
+{
+"id": "S29-16",
+"t0": 4055,
+"t1": 4060,
+"start": "1:07:35",
+"end": "1:07:40",
+"text": "He confirms that’s the end of the chapter and signs off for the next lesson.",
+"kind": "lecture"
+},
+{
+"id": "S29-17",
+"t0": 4060,
+"t1": 4065,
+"start": "1:07:40",
+"end": "1:07:45",
+"text": "One more plug for the description links. Maybe a contribution could feed him for a month. Or a day. Maybe just buy a coffee.",
+"kind": "lecture"
+},
+{
+"id": "S29-18",
+"t0": 4065,
+"t1": 4070,
+"start": "1:07:45",
+"end": "1:07:50",
+"text": "Six dollars for coffee? He thinks the price is ridiculous.",
+"kind": "lecture"
+},
+{
+"id": "S29-19",
+"t0": 4070,
+"t1": 4074,
+"start": "1:07:50",
+"end": "1:07:54",
+"text": "Goodbye, then a brief invitation for someone to go ahead. No additional caption follows this last cue.",
+"kind": "lecture"
+}
+]
+}
+]
