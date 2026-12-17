@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { hotGet, hotSet } from './hot';
 
 export type Lens = 'lecture' | 'mcat';
 export type LabelMode = 'essential' | 'all' | 'none' | 'quiz';
@@ -89,7 +90,11 @@ function systemReduced(): boolean {
 }
 
 export function StoreProvider({ children, initial }: { children: ReactNode; initial?: Partial<Prefs> }) {
-  const [prefs, setPrefsState] = useState<Prefs>(() => ({ ...load(KEY_PREFS, DEFAULT_PREFS), ...initial }));
+  const [prefs, setPrefsState] = useState<Prefs>(() => {
+    const kept = hotGet('prefs');
+    const base = kept && typeof kept === 'object' ? { ...DEFAULT_PREFS, ...(kept as Partial<Prefs>) } : DEFAULT_PREFS;
+    return { ...load(KEY_PREFS, base), ...initial };
+  });
   const [progress, setProgress] = useState<Progress>(() => load(KEY_PROGRESS, DEFAULT_PROGRESS));
   const [sysReduced, setSysReduced] = useState(systemReduced);
 
@@ -108,11 +113,8 @@ export function StoreProvider({ children, initial }: { children: ReactNode; init
   useEffect(() => save(KEY_PREFS, prefs), [prefs]);
   useEffect(() => save(KEY_PROGRESS, progress), [progress]);
 
-  // keep state across artifact republishes (claude.hot), when the host provides it
-  useEffect(() => {
-    const hot = (window as unknown as { claude?: { hot?: { snapshot?: (f: () => unknown) => void } } }).claude?.hot;
-    hot?.snapshot?.(() => ({ prefs, route: readRoute() }));
-  }, [prefs]);
+  // also kept in the page's hot snapshot (see shell/hot.ts), in case storage is unavailable
+  useEffect(() => hotSet('prefs', prefs), [prefs]);
 
   const setPrefs = useCallback((p: Partial<Prefs>) => setPrefsState((s) => ({ ...s, ...p })), []);
   const markVisited = useCallback(

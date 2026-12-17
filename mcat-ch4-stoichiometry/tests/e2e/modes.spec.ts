@@ -91,3 +91,27 @@ test('progress survives a reload', async ({ page }) => {
   await page.waitForLoadState('networkidle');
   await expect(page.getByText(/Score: \d \/ 1 answered correctly/)).toBeVisible();
 });
+
+test('typed text survives a republish through the host’s hot-state hook', async ({ page }) => {
+  await page.addInitScript(() => {
+    const w = window as unknown as { claude: unknown; __snap?: () => unknown };
+    w.claude = {
+      hot: {
+        ready: (fn: (d: Record<string, unknown>) => void) => fn({ 'conv-formula': 'H2SO4', 'conv-amount': '2' }),
+        snapshot: (fn: () => unknown) => {
+          w.__snap = fn;
+        },
+      },
+    };
+  });
+  await go(page, 'formulas');
+  const formula = page.getByRole('textbox', { name: 'Formula' });
+  await expect(formula).toHaveValue('H2SO4');
+  await expect(page.locator('.conv-out')).toContainText('mol');
+  await formula.fill('NaCl');
+  const snap = await page.evaluate(() => (window as unknown as { __snap: () => Record<string, unknown> }).__snap());
+  expect(snap['conv-formula']).toBe('NaCl');
+  expect(snap['conv-amount']).toBe('2');
+  expect(snap.route).toBe('formulas');
+  expect(snap.prefs).toMatchObject({ lens: 'lecture' });
+});

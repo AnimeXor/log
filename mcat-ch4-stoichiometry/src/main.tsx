@@ -11,13 +11,16 @@ import './styles/global.css';
 import { App } from './App';
 import { StoreProvider } from './shell/store';
 import { AppBoundary } from './shell/AppBoundary';
+import { bootHot } from './shell/hot';
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <AppBoundary>
-      <StoreProvider>
-        <App />
-      </StoreProvider>
-    </AppBoundary>
-  </StrictMode>,
+bootHot(() =>
+  createRoot(document.getElementById('root')!).render(
+    <StrictMode>
+      <AppBoundary>
+        <StoreProvider>
+          <App />
+        </StoreProvider>
+      </AppBoundary>
+    </StrictMode>,
+  ),
 );

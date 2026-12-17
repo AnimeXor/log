@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
+import { useHotState } from '../shell/hot';
 import { SECTIONS } from '../data/sections';
 import { AVOGADRO_4SF } from '../science/elements';
 import { FormulaError, molarMass, formulaUnicode } from '../science/formula';
@@ -51,9 +52,10 @@ const partLink = (id: string) => {
 const Q_LABEL: Record<Quantity, string> = { grams: 'grams (g)', moles: 'moles (mol)', particles: 'particles (count)' };
 
 function Converter() {
-  const [formula, setFormula] = useState('C6H12O6');
-  const [value, setValue] = useState('48');
-  const [from, setFrom] = useState<Quantity>('grams');
+  const [formula, setFormula] = useHotState('conv-formula', 'C6H12O6');
+  const [value, setValue] = useHotState('conv-amount', '48');
+  const [fromRaw, setFrom] = useHotState('conv-unit', 'grams');
+  const from: Quantity = fromRaw === 'moles' || fromRaw === 'particles' ? fromRaw : 'grams';
   let M = NaN;
   let err = '';
   try {
@@ -81,7 +83,7 @@ function Converter() {
         </label>
         <label className="field">
           <span className="label">Unit</span>
-          <select value={from} onChange={(e) => setFrom(e.target.value as Quantity)}>
+          <select value={from} onChange={(e) => setFrom(e.target.value)}>
             {(['grams', 'moles', 'particles'] as Quantity[]).map((q) => (
               <option key={q} value={q}>
                 {Q_LABEL[q]}

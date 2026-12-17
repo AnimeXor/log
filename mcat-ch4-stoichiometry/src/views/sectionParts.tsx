@@ -8,6 +8,7 @@ import { RichText, UnicodeChem } from '../ui/Chem';
 import { Icon } from '../ui/Icon';
 import { useStore, useWording } from '../shell/store';
 import { SCENES } from '../scenes/registry';
+import { useHotState } from '../shell/hot';
 
 interface CueRow {
   id: string;
@@ -282,7 +283,7 @@ export function MnemonicBox({ m }: { m: Mnemonic }) {
 
 export function RecallItemView({ item, sectionLink }: { item: RecallItem; sectionLink?: string }) {
   const { progress, setRecall } = useStore();
-  const [guess, setGuess] = useState('');
+  const [guess, setGuess] = useHotState(`recall-${item.id}`, '');
   const [shown, setShown] = useState(false);
   const status = progress.recall[item.id];
   return (

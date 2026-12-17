@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
+import { useHotState } from '../shell/hot';
 import { GLOSSARY } from '../data/glossary';
 import { SECTIONS } from '../data/sections';
 import { Badge } from '../ui/Badge';
 import { RichText } from '../ui/Chem';
 
 export default function GlossaryView() {
-  const [q, setQ] = useState('');
+  const [q, setQ] = useHotState('gloss-q', '');
   const [order, setOrder] = useState<'lecture' | 'az'>('lecture');
   useEffect(() => {
     document.title = 'Glossary · Ch. 4 Stoichiometry';
